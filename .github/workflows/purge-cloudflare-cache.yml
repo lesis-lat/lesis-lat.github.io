@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Purge all cached files
-        uses: fishmanlabs/cloudflare-purge-cache-action@v2.0.0
+        uses: fishmanlabs/cloudflare-purge-cache-action@a55bdcdcfe097e7512f05bae594a098ca9015dae # v2.0.0
         with:
           api_token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           zone_id: ${{ secrets.CLOUDFLARE_ZONE_ID }}

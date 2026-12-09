@@ -22,12 +22,18 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+          # create-pull-request authenticates with its own token input; do not
+          # leave the job token in .git/config for every later step.
+          persist-credentials: false
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: "3.2"
           bundler-cache: true
+          # Ruby downloads are public; do not hand the write-scoped job token
+          # to this action.
+          token: ""
 
       - name: Fetch posts from blog.lesis.lat
         run: bundle exec ruby script/sync_blog.rb
@@ -56,7 +62,7 @@ jobs:
 
       - name: Create or update pull request
         if: steps.changes.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
         with:
           commit-message: "chore: sync blog posts from blog.lesis.lat"
           branch: "automation/sync-blog"
