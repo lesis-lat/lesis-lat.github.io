@@ -15,15 +15,33 @@ order: 1
 
 O Forward Deployed Engineer atua em campo, dentro da operação do cliente. Você conduz o uso da plataforma LESIS pela equipe, se torna a pessoa a quem ela recorre em assuntos de segurança e leva o que vê de volta a quem constrói o produto.
 
-É aqui que cibersegurança e IA aplicada se encontram na prática. Você vai ver como a IA se comporta em sistemas reais, com equipes e prazos reais: onde ela economiza horas, onde precisa de uma pessoa para decidir e o que deveria fazer a seguir. O que você aprende em campo define como a LESIS constrói a sua IA.
-
 A atuação é híbrida: alguns dias da semana são presenciais em Campinas (SP), junto à equipe do cliente.
+
+## Na fronteira entre cibersegurança e IA aplicada
+
+A LESIS nasceu como laboratório de pesquisa aplicada em segurança: pesquisa de vulnerabilidades, engenharia reversa, fuzzing e ferramentas próprias. Hoje é um laboratório de IA focado em cibersegurança, e esse conhecimento está no produto.
+
+Trabalhamos com modelos fechados, como Claude e GPT, e com modelos de pesos abertos, como DeepSeek e GLM, e o cliente escolhe qual modelo cuida de cada tarefa. No laboratório, adaptamos modelos de pesos abertos para segurança, rodamos inferência em infraestrutura que nós ou o cliente controlamos e construímos datasets e benchmarks a partir da nossa pesquisa.
+
+Pouca gente vê de perto como a IA se comporta em segurança fora de um laboratório. Como FDE, você vê todos os dias, em sistemas reais, com equipes e prazos reais: onde ela economiza horas, onde precisa de uma pessoa para decidir e o que deveria fazer a seguir. O que você aprende em campo define como a LESIS constrói a sua IA.
+
+## O produto
+
+A LESIS é uma plataforma de cibersegurança nativa em IA para o programa de segurança inteiro: vulnerabilidades, código, superfície de ataque, conhecimento e incidentes no mesmo lugar.
+
+- **Revisão de código com IA** que só reporta um achado quando todas as verificações confirmam como um atacante chega nele. Achados altos e críticos são checados duas vezes.
+- **Cadeias de exploração e causas raiz:** a IA propõe como achados abertos se encadeiam em caminhos de ataque entre ativos, ou se agrupam por uma causa comum, e uma pessoa confirma, edita ou descarta.
+- **Correção comprovada:** quando um achado de código vai para reteste, a IA o verifica contra o código atual e publica o resultado.
+- **Guardrails desde o desenho:** segredos são mascarados antes de qualquer modelo ver o código, e os repositórios são conectados só para leitura.
+- **Conectada ao que o cliente já usa:** GitHub, GitLab e Bitbucket, logs e traces de produção (Datadog, New Relic), Jira e uma API REST documentada.
 
 ## O que você vai fazer
 
 - Conduzir o uso da plataforma LESIS dentro da operação do cliente, da conexão das fontes ao dia a dia do programa.
+- Trabalhar com a equipe do cliente sobre o que a IA propõe: validar cadeias de exploração e causas raiz e transformá-las em decisões.
 - Ser a referência do cliente em segurança: ajudar a decidir como corrigir cada achado, planejar e executar testes e pensar arquitetura e limites de confiança.
-- Colher casos de uso reais em campo e trabalhar com a equipe de produto para transformá-los em melhorias.
+- Escrever código quando o cliente precisar: integrações pela API, automações e ferramentas que encaixem a plataforma na operação.
+- Colher casos de uso reais em campo e trabalhar com as equipes de produto e de IA para transformá-los em melhorias.
 
 ## O que buscamos
 
@@ -34,7 +52,7 @@ A atuação é híbrida: alguns dias da semana são presenciais em Campinas (SP)
 
 ## Segurança: a gente treina você
 
-Você não precisa chegar especialista em segurança. Um time da LESIS dá suporte enquanto você desenvolve esse conhecimento, em achados, correções, retestes e revisões de arquitetura reais, até conduzir tudo isso por conta própria.
+Você não precisa chegar especialista em segurança. Um time da LESIS dá suporte enquanto você desenvolve esse conhecimento, em achados, correções, testes e revisões de arquitetura reais, até conduzir tudo isso por conta própria.
 
 ## Diferenciais
 

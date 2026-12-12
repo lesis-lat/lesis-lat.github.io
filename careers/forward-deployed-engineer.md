@@ -15,15 +15,33 @@ order: 1
 
 A Forward Deployed Engineer works in the field, inside the client's operation. You lead how their team uses the LESIS platform, become the person they turn to on security questions, and bring what you see back to the people who build the product.
 
-This is where cybersecurity meets applied AI in practice. You will see how AI performs on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
-
 The role is hybrid: some days of the week are in person in Campinas (SP), with the client's team.
+
+## At the frontier of cybersecurity and applied AI
+
+LESIS began as an applied security research lab: vulnerability research, reverse engineering, fuzzing and custom tooling. Today it is an AI lab focused on cybersecurity, and that knowledge is built into the product.
+
+We work with closed models such as Claude and GPT and with open-weight models such as DeepSeek and GLM, and the client chooses which model handles each task. In the lab, we adapt open-weight models for security, run inference on infrastructure we or the client control, and build datasets and benchmarks from our research.
+
+Few people get to see up close how AI performs on security outside a lab. As an FDE, you see it every day, on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
+
+## The product
+
+LESIS is an AI-native cybersecurity platform for the whole security program: vulnerabilities, code, attack surface, knowledge and incidents in one place.
+
+- **AI code review** that reports a finding only when every verification confirms how an attacker reaches it. High and critical findings are checked twice.
+- **Exploit chains and root causes:** AI proposes how open findings chain into attack paths across assets, or group under a shared cause, and a person confirms, edits or dismisses them.
+- **Proof of fix:** when a code finding moves to retest, AI checks it against the current code and posts the result.
+- **Guardrails by design:** secrets are masked before any model sees the code, and repositories are connected read-only.
+- **Connected to what the client already uses:** GitHub, GitLab and Bitbucket, production logs and traces (Datadog, New Relic), Jira and a documented REST API.
 
 ## What you will do
 
 - Lead the use of the LESIS platform inside the client's operation, from connecting their sources to running the program day to day.
+- Work with the client's team on what the AI proposes: validate exploit chains and root causes and turn them into decisions.
 - Be the client's reference on security: help decide how to fix each finding, plan and run tests, and think through architecture and trust boundaries.
-- Collect real use cases from the field and work with the product team to turn them into improvements.
+- Write code when the client needs it: API integrations, automations and tools that fit the platform into their operation.
+- Collect real use cases from the field and work with the product and AI teams to turn them into improvements.
 
 ## What we look for
 
@@ -34,7 +52,7 @@ The role is hybrid: some days of the week are in person in Campinas (SP), with t
 
 ## Security: we train you
 
-You do not need to arrive as a security specialist. A LESIS team supports you while you build that knowledge, on real findings, fixes, retests and architecture reviews, until you can lead them on your own.
+You do not need to arrive as a security specialist. A LESIS team supports you while you build that knowledge, on real findings, fixes, tests and architecture reviews, until you can lead them on your own.
 
 ## Nice to have
 

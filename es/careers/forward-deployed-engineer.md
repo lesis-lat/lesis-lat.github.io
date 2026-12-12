@@ -15,15 +15,33 @@ order: 1
 
 El Forward Deployed Engineer trabaja en campo, dentro de la operación del cliente. Conduces el uso de la plataforma LESIS por parte de su equipo, te conviertes en la persona a la que acuden en temas de seguridad y llevas lo que ves de vuelta a quienes construyen el producto.
 
-Aquí es donde la ciberseguridad y la IA aplicada se encuentran en la práctica. Verás cómo se comporta la IA en sistemas reales, con equipos y plazos reales: dónde ahorra horas, dónde necesita que una persona decida y qué debería hacer después. Lo que aprendas en campo define cómo LESIS construye su IA.
-
 El puesto es híbrido: algunos días de la semana son presenciales en Campinas (SP, Brasil), junto al equipo del cliente.
+
+## En la frontera entre ciberseguridad e IA aplicada
+
+LESIS nació como laboratorio de investigación aplicada en seguridad: investigación de vulnerabilidades, ingeniería inversa, fuzzing y herramientas propias. Hoy es un laboratorio de IA enfocado en ciberseguridad, y ese conocimiento está en el producto.
+
+Trabajamos con modelos cerrados, como Claude y GPT, y con modelos de pesos abiertos, como DeepSeek y GLM, y el cliente elige qué modelo se encarga de cada tarea. En el laboratorio, adaptamos modelos de pesos abiertos para seguridad, ejecutamos inferencia en infraestructura que nosotros o el cliente controlamos y construimos datasets y benchmarks a partir de nuestra investigación.
+
+Pocas personas ven de cerca cómo se comporta la IA en seguridad fuera de un laboratorio. Como FDE, lo ves todos los días, en sistemas reales, con equipos y plazos reales: dónde ahorra horas, dónde necesita que una persona decida y qué debería hacer después. Lo que aprendas en campo define cómo LESIS construye su IA.
+
+## El producto
+
+LESIS es una plataforma de ciberseguridad nativa en IA para todo el programa de seguridad: vulnerabilidades, código, superficie de ataque, conocimiento e incidentes en un mismo lugar.
+
+- **Revisión de código con IA** que solo reporta un hallazgo cuando todas las verificaciones confirman cómo llega a él un atacante. Los hallazgos altos y críticos se verifican dos veces.
+- **Cadenas de explotación y causas raíz:** la IA propone cómo los hallazgos abiertos se encadenan en caminos de ataque entre activos, o se agrupan por una causa común, y una persona confirma, edita o descarta.
+- **Corrección comprobada:** cuando un hallazgo de código pasa a retest, la IA lo verifica contra el código actual y publica el resultado.
+- **Guardrails desde el diseño:** los secretos se enmascaran antes de que cualquier modelo vea el código, y los repositorios se conectan solo en lectura.
+- **Conectada a lo que el cliente ya usa:** GitHub, GitLab y Bitbucket, logs y trazas de producción (Datadog, New Relic), Jira y una API REST documentada.
 
 ## Qué harás
 
 - Conducir el uso de la plataforma LESIS dentro de la operación del cliente, desde la conexión de sus fuentes hasta el día a día del programa.
+- Trabajar con el equipo del cliente sobre lo que propone la IA: validar cadenas de explotación y causas raíz y convertirlas en decisiones.
 - Ser la referencia del cliente en seguridad: ayudar a decidir cómo corregir cada hallazgo, planificar y ejecutar pruebas, y pensar la arquitectura y los límites de confianza.
-- Recoger casos de uso reales en campo y trabajar con el equipo de producto para convertirlos en mejoras.
+- Escribir código cuando el cliente lo necesite: integraciones por la API, automatizaciones y herramientas que encajen la plataforma en su operación.
+- Recoger casos de uso reales en campo y trabajar con los equipos de producto y de IA para convertirlos en mejoras.
 
 ## Qué buscamos
 
@@ -34,7 +52,7 @@ El puesto es híbrido: algunos días de la semana son presenciales en Campinas (
 
 ## Seguridad: te formamos
 
-No necesitas llegar como especialista en seguridad. Un equipo de LESIS te acompaña mientras desarrollas ese conocimiento, en hallazgos, correcciones, retests y revisiones de arquitectura reales, hasta que puedas conducirlos por tu cuenta.
+No necesitas llegar como especialista en seguridad. Un equipo de LESIS te acompaña mientras desarrollas ese conocimiento, en hallazgos, correcciones, pruebas y revisiones de arquitectura reales, hasta que puedas conducirlos por tu cuenta.
 
 ## Deseable
 
