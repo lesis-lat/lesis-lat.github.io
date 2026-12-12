@@ -2276,7 +2276,7 @@
     outline-offset: 3px;
   }
 
-  .page-head-stack {
+  .page-head-grid.page-head-stack {
     grid-template-columns: minmax(0, 1fr);
     gap: 2.5rem;
     align-items: start;
