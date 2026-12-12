@@ -7,21 +7,21 @@ job_title: "Forward Deployed Engineer"
 team: "Ingeniería"
 location: "Híbrido, Campinas (SP, Brasil)"
 employment: "Tiempo completo"
-summary: "Lleva la IA aplicada a la ciberseguridad a la operación del cliente: conduce el uso de la plataforma con su equipo, sé su referencia en seguridad y lleva lo que aprendas de vuelta al producto."
+summary: "Lleva la IA aplicada a la ciberseguridad a la operación de nuestros clientes: conduce el uso de la plataforma con sus equipos, sé su referencia en seguridad y lleva lo que aprendas de vuelta al producto."
 order: 1
 ---
 
 ## Sobre el puesto
 
-El Forward Deployed Engineer trabaja en campo, dentro de la operación del cliente. Conduces el uso de la plataforma LESIS por parte de su equipo, te conviertes en la persona a la que acuden en temas de seguridad y llevas lo que ves de vuelta a quienes construyen el producto.
+El Forward Deployed Engineer trabaja en campo, dentro de la operación de más de un cliente, cada uno con su propio alcance. Conduces el uso de la plataforma LESIS por parte de sus equipos, te conviertes en la persona a la que acuden en temas de seguridad y llevas lo que ves de vuelta a quienes construyen el producto.
 
-El puesto es híbrido: algunos días de la semana son presenciales en Campinas (SP, Brasil), junto al equipo del cliente.
+El puesto es híbrido: algunos días de la semana son presenciales en Campinas (SP, Brasil), junto a los equipos de los clientes.
 
 ## En la frontera entre ciberseguridad e IA aplicada
 
 LESIS nació como laboratorio de investigación aplicada en seguridad: investigación de vulnerabilidades, ingeniería inversa, fuzzing y herramientas propias. Hoy es un laboratorio de IA enfocado en ciberseguridad, y ese conocimiento está en el producto.
 
-Trabajamos con modelos cerrados, como Claude y GPT, y con modelos de pesos abiertos, como DeepSeek y GLM, y el cliente elige qué modelo se encarga de cada tarea. En el laboratorio, adaptamos modelos de pesos abiertos para seguridad, ejecutamos inferencia en infraestructura que nosotros o el cliente controlamos y construimos datasets y benchmarks a partir de nuestra investigación.
+Trabajamos con modelos cerrados, como Claude y GPT, y con modelos de pesos abiertos, como DeepSeek y GLM, y cada cliente elige qué modelo se encarga de cada tarea. En el laboratorio, adaptamos modelos de pesos abiertos para seguridad, ejecutamos inferencia en infraestructura que nosotros o nuestros clientes controlamos y construimos datasets y benchmarks a partir de nuestra investigación.
 
 Pocas personas ven de cerca cómo se comporta la IA en seguridad fuera de un laboratorio. Como FDE, lo ves todos los días, en sistemas reales, con equipos y plazos reales: dónde ahorra horas, dónde necesita que una persona decida y qué debería hacer después. Lo que aprendas en campo define cómo LESIS construye su IA.
 
@@ -33,21 +33,21 @@ LESIS es una plataforma de ciberseguridad nativa en IA para todo el programa de 
 - **Cadenas de explotación y causas raíz:** la IA propone cómo los hallazgos abiertos se encadenan en caminos de ataque entre activos, o se agrupan por una causa común, y una persona confirma, edita o descarta.
 - **Corrección comprobada:** cuando un hallazgo de código pasa a retest, la IA lo verifica contra el código actual y publica el resultado.
 - **Guardrails desde el diseño:** los secretos se enmascaran antes de que cualquier modelo vea el código, y los repositorios se conectan solo en lectura.
-- **Conectada a lo que el cliente ya usa:** GitHub, GitLab y Bitbucket, logs y trazas de producción (Datadog, New Relic), Jira y una API REST documentada.
+- **Conectada a lo que los clientes ya usan:** GitHub, GitLab y Bitbucket, logs y trazas de producción (Datadog, New Relic), Jira y una API REST documentada.
 
 ## Qué harás
 
-- Conducir el uso de la plataforma LESIS dentro de la operación del cliente, desde la conexión de sus fuentes hasta el día a día del programa.
-- Trabajar con el equipo del cliente sobre lo que propone la IA: validar cadenas de explotación y causas raíz y convertirlas en decisiones.
-- Ser la referencia del cliente en seguridad: ayudar a decidir cómo corregir cada hallazgo, planificar y ejecutar pruebas, y pensar la arquitectura y los límites de confianza.
-- Escribir código cuando el cliente lo necesite: integraciones por la API, automatizaciones y herramientas que encajen la plataforma en su operación.
+- Conducir el uso de la plataforma LESIS dentro de la operación de cada cliente, desde la conexión de sus fuentes hasta el día a día del programa.
+- Trabajar con los equipos de los clientes sobre lo que propone la IA: validar cadenas de explotación y causas raíz y convertirlas en decisiones.
+- Ser la referencia de los clientes en seguridad: ayudar a decidir cómo corregir cada hallazgo, planificar y ejecutar pruebas, y pensar la arquitectura y los límites de confianza.
+- Escribir código cuando un cliente lo necesite: integraciones por la API, automatizaciones y herramientas que encajen la plataforma en su operación.
 - Recoger casos de uso reales en campo y trabajar con los equipos de producto y de IA para convertirlos en mejoras.
 
 ## Qué buscamos
 
 - Una base sólida en ingeniería de software: algoritmos, estructuras de datos y tecnologías modernas. Este requisito es obligatorio.
 - La capacidad de hacer el trabajo por tu cuenta. Tendrás IA ilimitada en el día a día, y esperamos que la uses, pero necesitas el conocimiento para leer, escribir y depurar código sin ella.
-- Comunicación clara con ingenieros y gerentes, y comodidad siendo la persona a la que acude el cliente.
+- Comunicación clara con ingenieros y gerentes, y comodidad siendo la persona a la que acuden los clientes.
 - Disponibilidad para trabajar presencialmente en Campinas (SP, Brasil) algunos días por semana.
 
 ## Seguridad: te formamos
@@ -57,6 +57,6 @@ No necesitas llegar como especialista en seguridad. Un equipo de LESIS te acompa
 ## Deseable
 
 - Experiencia en seguridad de aplicaciones o de infraestructura: encontrar vulnerabilidades, explicarlas y ayudar a los equipos a corregirlas.
-- Experiencia en un rol técnico de cara al cliente: consultoría, solutions engineering o un servicio gestionado.
+- Experiencia en un rol técnico de cara a clientes: consultoría, solutions engineering o un servicio gestionado.
 - Familiaridad con pipelines de CI/CD, entornos en la nube y herramientas como Jira, GitHub o GitLab.
 - Proyectos, herramientas o write-ups que puedas mostrarnos.
