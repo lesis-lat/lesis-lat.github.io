@@ -21,7 +21,7 @@ A atuação é híbrida: alguns dias da semana são presenciais em Campinas (SP)
 
 A LESIS nasceu como laboratório de pesquisa aplicada em segurança: pesquisa de vulnerabilidades, engenharia reversa, fuzzing e ferramentas próprias. Hoje é um laboratório de IA focado em cibersegurança, e esse conhecimento está no produto.
 
-Trabalhamos com modelos fechados, como Claude e GPT, e com modelos de pesos abertos, como DeepSeek e GLM, e cada cliente escolhe qual modelo cuida de cada tarefa. No laboratório, adaptamos modelos de pesos abertos para segurança, rodamos inferência em infraestrutura que nós ou nossos clientes controlamos e construímos datasets e benchmarks a partir da nossa pesquisa.
+Trabalhamos com modelos fechados de laboratórios como Anthropic e OpenAI e com modelos de pesos abertos, como DeepSeek e GLM, e cada cliente escolhe qual modelo cuida de cada tarefa. No laboratório, adaptamos modelos de pesos abertos para segurança, rodamos inferência em infraestrutura que nós ou nossos clientes controlamos e construímos datasets e benchmarks a partir da nossa pesquisa.
 
 Pouca gente vê de perto como a IA se comporta em segurança fora de um laboratório. Como FDE, você vê todos os dias, em sistemas reais, com equipes e prazos reais: onde ela economiza horas, onde precisa de uma pessoa para decidir e o que deveria fazer a seguir. O que você aprende em campo define como a LESIS constrói a sua IA.
 

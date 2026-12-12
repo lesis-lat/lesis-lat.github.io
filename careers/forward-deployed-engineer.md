@@ -21,7 +21,7 @@ The role is hybrid: some days of the week are in person in Campinas (SP), with t
 
 LESIS began as an applied security research lab: vulnerability research, reverse engineering, fuzzing and custom tooling. Today it is an AI lab focused on cybersecurity, and that knowledge is built into the product.
 
-We work with closed models such as Claude and GPT and with open-weight models such as DeepSeek and GLM, and each client chooses which model handles each task. In the lab, we adapt open-weight models for security, run inference on infrastructure we or our clients control, and build datasets and benchmarks from our research.
+We work with closed models from labs such as Anthropic and OpenAI and with open-weight models such as DeepSeek and GLM, and each client chooses which model handles each task. In the lab, we adapt open-weight models for security, run inference on infrastructure we or our clients control, and build datasets and benchmarks from our research.
 
 Few people get to see up close how AI performs on security outside a lab. As an FDE, you see it every day, on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
 
