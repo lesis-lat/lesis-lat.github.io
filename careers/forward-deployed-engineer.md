@@ -29,11 +29,10 @@ Few people get to see up close how AI performs on security outside a lab. As an 
 
 LESIS is an AI-native cybersecurity platform for the whole security program: vulnerabilities, code, attack surface, knowledge and incidents in one place.
 
+- **Many sources, one picture:** the platform is fed by many data sources from each client: source code, production logs and traces, deployment history, tickets and the asset inventory. It is a large, intensive volume of data, and by crossing all of it we deliver what no one else can: we detect more vulnerabilities, find out whether anyone has tried to exploit them, and classify risk more efficiently.
 - **AI code review** that reports a finding only when every verification confirms how an attacker reaches it. High and critical findings are checked twice.
 - **Exploit chains and root causes:** AI proposes how open findings chain into attack paths across assets, or group under a shared cause, and a person confirms, edits or dismisses them.
 - **Proof of fix:** when a code finding moves to retest, AI checks it against the current code and posts the result.
-- **Guardrails by design:** secrets are masked before any model sees the code, and repositories are connected read-only.
-- **Connected to what clients already use:** GitHub, GitLab and Bitbucket, production logs and traces (Datadog, New Relic), Jira and a documented REST API.
 
 ## What you will do
 

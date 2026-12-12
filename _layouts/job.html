@@ -17,9 +17,9 @@ layout: landing
 <section class="page-head" data-chrome="light" aria-labelledby="job-title">
   <div class="wrap">
     <p class="eyebrow reveal"><a class="text-link" href="{{ careers_url }}">&larr; {{ c.back }}</a></p>
-    <div class="page-head-grid">
+    <div class="page-head-grid page-head-stack">
       <h1 id="job-title" class="page-title reveal">{{ page.job_title | escape }}</h1>
-      <div class="reveal" style="--i:1">
+      <div class="job-head-body reveal" style="--i:1">
         <dl class="job-facts">
           <div><dt>{{ c.team }}</dt><dd>{{ page.team | escape }}</dd></div>
           <div><dt>{{ c.location }}</dt><dd>{{ page.location | escape }}</dd></div>

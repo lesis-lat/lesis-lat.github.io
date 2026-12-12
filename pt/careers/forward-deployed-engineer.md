@@ -29,11 +29,10 @@ Pouca gente vê de perto como a IA se comporta em segurança fora de um laborat�
 
 A LESIS é uma plataforma de cibersegurança nativa em IA para o programa de segurança inteiro: vulnerabilidades, código, superfície de ataque, conhecimento e incidentes no mesmo lugar.
 
+- **Muitas fontes, um só contexto:** a plataforma é alimentada por múltiplas fontes de dados de cada cliente: código-fonte, logs e traces de produção, histórico de deploys, tickets e inventário de ativos. É um volume de dados grande e intensivo, e é cruzando tudo isso que entregamos o que ninguém mais consegue: detectamos mais vulnerabilidades, identificamos se houve tentativa de exploração e classificamos os riscos de forma mais eficiente.
 - **Revisão de código com IA** que só reporta um achado quando todas as verificações confirmam como um atacante chega nele. Achados altos e críticos são checados duas vezes.
 - **Cadeias de exploração e causas raiz:** a IA propõe como achados abertos se encadeiam em caminhos de ataque entre ativos, ou se agrupam por uma causa comum, e uma pessoa confirma, edita ou descarta.
 - **Correção comprovada:** quando um achado de código vai para reteste, a IA o verifica contra o código atual e publica o resultado.
-- **Guardrails desde o desenho:** segredos são mascarados antes de qualquer modelo ver o código, e os repositórios são conectados só para leitura.
-- **Conectada ao que os clientes já usam:** GitHub, GitLab e Bitbucket, logs e traces de produção (Datadog, New Relic), Jira e uma API REST documentada.
 
 ## O que você vai fazer
 

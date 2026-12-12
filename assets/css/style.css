@@ -2276,6 +2276,14 @@
     outline-offset: 3px;
   }
 
+  .page-head-stack {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .job-head-body { max-width: 44rem; }
+
   .job-facts {
     display: flex;
     flex-wrap: wrap;
