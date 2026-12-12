@@ -1028,10 +1028,10 @@ press:
 # translations); see careers/_example.md. {title} is the position.
 careers:
   eyebrow: "Careers"
-  title: "Work on the security of systems that matter."
+  title: "Work at the frontier of cybersecurity and applied AI."
   lead:
-    - "LESIS engineers find vulnerabilities, investigate incidents and build the platform that keeps every finding on record, for organizations across Latin America and beyond."
-    - "We hire people who read the code, verify before they claim, and write down what they learn."
+    - "LESIS is an AI lab focused on cybersecurity. We put AI to work on real security problems (finding vulnerabilities, reviewing code, investigating incidents, running security programs) and our engineers stand behind every decision it makes."
+    - "We hire engineers who want to build what comes next in both fields, and who read the code and verify before they claim."
   positions_link: "Open positions"
   positions:
     title: "Open positions"

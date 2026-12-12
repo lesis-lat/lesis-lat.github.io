@@ -1,13 +1,13 @@
 ---
 layout: job
 title: "Forward Deployed Engineer | LESIS"
-description: "Work inside our clients' operations: run the LESIS platform with their teams, guide fixes, retests and architecture, and bring what you learn back to the product. Hybrid, Campinas (SP)."
+description: "Work at the frontier of cybersecurity and applied AI, inside our clients' operations: run the LESIS platform with their teams, guide fixes, tests and architecture, and bring what you learn back to the product. Hybrid, Campinas (SP)."
 permalink: /careers/forward-deployed-engineer/
 job_title: "Forward Deployed Engineer"
 team: "Engineering"
 location: "Hybrid, Campinas (SP)"
 employment: "Full-time"
-summary: "Work inside the client's operation: run the platform with their team, be their reference on security and bring what you learn back to the product."
+summary: "Take applied AI for cybersecurity into the client's operation: run the platform with their team, be their reference on security and bring what you learn back to the product."
 order: 1
 ---
 
@@ -15,13 +15,14 @@ order: 1
 
 A Forward Deployed Engineer works in the field, inside the client's operation. You lead how their team uses the LESIS platform, become the person they turn to on security questions, and bring what you see back to the people who build the product.
 
+This is where cybersecurity meets applied AI in practice. You will see how AI performs on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
+
 The role is hybrid: some days of the week are in person in Campinas (SP), with the client's team.
 
 ## What you will do
 
 - Lead the use of the LESIS platform inside the client's operation, from connecting their sources to running the program day to day.
-- Be the client's reference on security: help decide how to fix each finding, plan and run retests, and think through architecture and trust boundaries.
-- Run new assessments when a system needs one, and keep every finding on record in the platform.
+- Be the client's reference on security: help decide how to fix each finding, plan and run tests, and think through architecture and trust boundaries.
 - Collect real use cases from the field and work with the product team to turn them into improvements.
 
 ## What we look for

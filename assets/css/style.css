@@ -2877,7 +2877,8 @@
   }
 
   body.landing .newsletter-edition p,
-  body.landing .newsletter-edition li {
+  body.landing .newsletter-edition li,
+  body.landing .job-description li {
     text-align: justify;
     -webkit-hyphens: auto;
     hyphens: auto;

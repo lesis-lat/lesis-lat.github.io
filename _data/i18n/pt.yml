@@ -1021,10 +1021,10 @@ press:
 # --- Carreiras ------------------------------------------------------------------
 careers:
   eyebrow: "Carreiras"
-  title: "Trabalhe na segurança de sistemas que importam."
+  title: "Trabalhe na fronteira entre cibersegurança e IA aplicada."
   lead:
-    - "Os engenheiros da LESIS encontram vulnerabilidades, investigam incidentes e constroem a plataforma que mantém cada achado registrado, para organizações em toda a América Latina e além."
-    - "Contratamos pessoas que leem o código, verificam antes de afirmar e registram o que aprendem."
+    - "A LESIS é um laboratório de IA focado em cibersegurança. Colocamos IA para trabalhar em problemas reais de segurança (encontrar vulnerabilidades, revisar código, investigar incidentes, operar programas de segurança) e nossos engenheiros respondem por cada decisão que ela toma."
+    - "Contratamos engenheiros que querem construir o que vem a seguir nas duas áreas, e que leem o código e verificam antes de afirmar."
   positions_link: "Vagas abertas"
   positions:
     title: "Vagas abertas"
