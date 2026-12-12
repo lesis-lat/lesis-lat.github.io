@@ -48,6 +48,7 @@ footer:
   daybreak: "OpenAI Daybreak"
   frontier: "Mythos and Daybreak"
   onprem: "On-premises AI"
+  offerings: "Services"
   company: "Company"
   about: "About LESIS"
   partnership: "Partnership"
@@ -111,7 +112,7 @@ home:
         height: 900
         screen: "Code repositories"
         alt: "LESIS code repositories: opening payments-api shows its secret scan and the AI code review, where five possible vulnerabilities were checked by a second review and one was confirmed, then the findings linked to it."
-      - label: "Exploit chains and root causes"
+      - label: "Attack paths and root causes"
         title: "See how findings chain into real attacks."
         text: "AI correlates open findings into attack paths and groups them by the correction they share. Analysts edit, add or dismiss each step, and every change is marked with who made it."
         points: ["Attack paths across findings and assets", "Root causes that close several findings at once", "Steps edited or added by people, marked as such", "Full-screen present mode and a YAML editor"]
@@ -193,8 +194,8 @@ home:
         text: "Your remediation metrics beside the median and quartiles of other organizations on LESIS, none of them named."
       - title: "The value of the program"
         text: "What your findings would be worth, priced per severity from bug bounty data or from values your organization sets."
-      - title: "Two-step sign-in"
-        text: "A password and a one-time code sent by email. New accounts wait for an administrator's approval."
+      - title: "Passkeys and security keys"
+        text: "Sign in with a password, then a passkey or a physical key such as a YubiKey; the emailed code is only a fallback until one is added. Sensitive changes ask for the key again, administrators can refuse synced passkeys, and new accounts wait for approval."
       - title: "Least privilege on your code"
         text: "Read-only repository access, GitHub tokens limited to the repository being scanned, and stored credentials encrypted."
       - title: "Deadlines you set"
@@ -205,6 +206,7 @@ home:
     display: "Engineers behind every finding."
     text: >-
       LESIS is built and backed by a security research lab. Your organization has a named LESIS advisor, and the same engineers review what the AI proposes, triage what outside researchers send and run deeper assessments when a system needs one.
+    services_label: "Services"
     items:
       - title: "Your advisor"
         text: "A named LESIS engineer for your organization, reachable from inside the platform, who knows your context."
@@ -593,6 +595,396 @@ onprem:
   closing:
     title: ["Bring the model to your code,", "not your code", "to the model."]
     text: "Tell us where your code lives. We will tell you what it takes to run LESIS there."
+
+# --- Service pages ---------------------------------------------------------------
+# /security-engineering/, /consultancy/, /vulnerability-research/,
+# /custom-security-tooling/, /incident-investigations/, /due-diligence/ and
+# /managed-program/ share _includes/pages/service.html.
+# Each page's front matter names its entry in items; order sets the order of
+# the footer links and of "Other services".
+services:
+  eyebrow: "Services"
+  request: "Talk to an engineer"
+  how_link: "How we work across your data"
+  facts_eyebrow: "What changes"
+  work_eyebrow: "The work"
+  steps_eyebrow: "How it runs"
+  more_eyebrow: "Other services"
+  more_link: "Learn more"
+  delivery:
+    eyebrow: "Your data, combined"
+    title: "Every source you have, <br>read as one system."
+    intro: >-
+      Your code, production telemetry, deployments, tickets, inventory and documentation usually live in a dozen tools, and an engagement only sees the slice it is handed. We connect them read-only and work across all of them at once: a vulnerability in the code is checked against your production logs, an alert is traced back to the line that caused it, and every question follows the evidence wherever it leads. AI does the reading, so the depth comes without the wait.
+    sources_label: "Sources we combine"
+    sources: ["GitHub, GitLab, Bitbucket", "Datadog, New Relic", "Deployment history", "Jira", "Asset inventory", "Policies and threat models", "Disclosure reports", "Vendor assessments", "Your tools, through the API"]
+    order: ["sources", "engineers", "ai"]
+    labels:
+      sources: "What we combine"
+      engineers: "Our engineers"
+      ai: "AI"
+    icons:
+      sources: "layers"
+      engineers: "person"
+      ai: "spark"
+  order: ["security_engineering", "consultancy", "vulnerability_research", "custom_tooling", "incident_investigations", "due_diligence", "managed_program"]
+  items:
+    security_engineering:
+      name: "Security Engineering"
+      path: "/security-engineering/"
+      summary: "Architecture, security controls and SSDLC, decided with your engineers against the code and infrastructure you actually run."
+      title: "Security designed against the system you actually run."
+      lead:
+        - "We work alongside your engineers on architecture, security controls and the secure development lifecycle of a product as it evolves."
+        - "Design reviews start from your real repositories, asset graph and pipeline output, not from a diagram that drifted months ago. AI reads every change as it lands, so a decision taken in review is checked in the code that follows."
+      facts:
+        - value: "Grounded"
+          text: "Design reviews run against your repositories and asset graph, not against a slide."
+        - value: "Tuned"
+          text: "SAST, DAST and SCA chosen for your stack, with thresholds that fail a build only when they should."
+        - value: "Linked"
+          text: "Threat models connected to the assets, repositories and findings they describe."
+        - value: "Continuous"
+          text: "Every change read by AI code review and reported only when a second review confirms it."
+      work:
+        display: "Security is cheapest while the system is still being drawn."
+        text:
+          - >-
+            We review designs, map trust boundaries and data flows, and help your team weigh security decisions before and during implementation: a new system, a migration or a change to an existing product. Because your repositories and infrastructure are connected, the review covers what is really there, including the services nobody drew.
+          - >-
+            We also build security into the development cycle (SSDLC). We select, implement and tune SAST, DAST and SCA for your stack and CI/CD pipeline, set the thresholds at which a build fails, and triage what the tools report alongside the AI code review, so engineers receive findings that are real rather than a queue of alerts. Where it fits, we use tooling we maintain, such as <a href="https://github.com/lesis-lat/security-gate" target="_blank" rel="noopener noreferrer">Security Gate</a>.
+      pillars:
+        sources:
+          title: "The design, the code and the infrastructure, side by side."
+          text: "Repositories from GitHub, GitLab or Bitbucket, the asset inventory and how it connects, scanner output from your pipeline and the threat models in LESIS Knowledge, all on the same record."
+          points: ["Repositories, read-only and kept in sync", "Asset graph with internet-facing systems marked", "Pipeline results through the API"]
+        engineers:
+          title: "Reviews that go where the risk is."
+          text: "Our engineers are not limited to the diagram they were shown. They follow a data flow into the code, check which services are exposed and question assumptions against what is deployed. A named LESIS advisor keeps the context from one review to the next."
+          points: ["Design and architecture reviews", "Threat models written with your team", "A named advisor across reviews"]
+        ai:
+          title: "Every change, read."
+          text: "AI maps each application, follows the data from where it enters to where it is used and reports only what a second, stronger review confirms. When a fix lands, it checks the finding against the current code."
+          points: ["Incremental review of what changed", "Verified before it reports", "Secrets judged without the AI seeing the value"]
+      steps_title: "From the first diagram <br>to every commit after it."
+      steps:
+        - title: "Connect"
+          text: "We connect your repositories read-only and record the assets in scope, so the review starts from the system as it is."
+        - title: "Design review"
+          text: "We map trust boundaries and data flows with your engineers, review the controls and record the threat model, linked to what it covers."
+        - title: "Pipeline"
+          text: "We select and tune SAST, DAST and SCA, set the thresholds that fail a build and triage what the tools report."
+        - title: "As it evolves"
+          text: "AI reviews each change, findings carry deadlines, and your advisor revisits assumptions as the product grows."
+      closing:
+        title: ["Build it secure", "while it is still", "on the whiteboard."]
+        text: "Tell us what you are building and where it is headed. We will show you what we would connect first and how the reviews would run."
+
+    vulnerability_research:
+      name: "Vulnerability Research"
+      path: "/vulnerability-research/"
+      summary: "Several engineers attack your system at once, with the code, the infrastructure and production telemetry in front of them."
+      title: "Find how it breaks. Then find out if it already did."
+      lead:
+        - "We investigate how your system can be compromised, with reproducible evidence and guidance for remediation."
+        - "The research is not done blind. Engineers work with the source code, the asset graph and, when you connect them, your production logs and traces, so a vulnerability can be checked against real traffic: whether it was reached, from where, and since which deployment."
+      facts:
+        - value: "Scoped"
+          text: "Around your threat model and attack surface, not a generic checklist."
+        - value: "Proven"
+          text: "Each vulnerability confirmed by more than one engineer, with evidence your team can reproduce."
+        - value: "Checked"
+          text: "Against production telemetry, to see whether the weakness was already reached."
+        - value: "Chained"
+          text: "Findings correlated into attack paths, so you see what they expose together."
+      work:
+        display: "A list of issues is not an assessment. An attacker's path through your system is."
+        text:
+          - >-
+            We scope the assessment around the product's threat model and attack surface. Depending on the system, the work combines application and infrastructure testing, architecture and code review, reverse engineering and exploit development. Several specialists work on the same system at the same time, each from a different background, which means more components examined, fewer individual blind spots and findings cross-validated before they are recorded.
+          - >-
+            Because the code, the inventory and your telemetry are on the same record, a finding does not stop at "this is vulnerable". We follow it to what it reaches, chain it with other weaknesses, and check your logs and traces for signs it was already exploited, separating our own authorized tests from everything else.
+      pillars:
+        sources:
+          title: "The code, the attack surface and real traffic."
+          text: "Source code from your repositories, the asset graph with what faces the internet, earlier findings and disclosure reports, and production logs and spans from Datadog or New Relic, with the history of what was deployed when."
+          points: ["Source code and asset graph", "Logs, spans and deployment history", "Earlier findings and disclosure reports"]
+        engineers:
+          title: "Several researchers, no fixed script."
+          text: "Engineers move freely between black-box testing, the code and the telemetry, following a weakness wherever it leads instead of ticking a checklist. Each vulnerability is reproduced and confirmed by a second engineer before it reaches your team."
+          points: ["Several specialists on the same system", "Exploit development where impact is in doubt", "Fixes retested before a finding closes"]
+        ai:
+          title: "Exploitability, chains and root causes."
+          text: "AI checks a confirmed vulnerability against the telemetry windows you allow, correlates open findings into attack paths and groups them by the correction they share. Analysts confirm, edit or dismiss every step."
+          points: ["Exploitability checked against telemetry", "Attack paths across findings and assets", "Root causes that close several findings at once"]
+      steps_title: "From the threat model <br>to proof of fix."
+      steps:
+        - title: "Scope"
+          text: "We define the assessment from the threat model and attack surface, and connect the sources that will inform it."
+        - title: "Research"
+          text: "Several engineers work the system at once: application and infrastructure testing, code and architecture review, reverse engineering."
+        - title: "Prove"
+          text: "Each vulnerability is reproduced, confirmed by a second engineer and checked against telemetry for signs of earlier exploitation."
+        - title: "Close"
+          text: "Findings reach their owners with deadlines, in LESIS or in Jira; the fix is retested and the finding closes only when it holds."
+      closing:
+        title: ["Find it before", "someone else", "does."]
+        text: "Tell us about the system that worries you most. We will tell you how we would scope the research and which sources we would ask to connect."
+
+    custom_tooling:
+      name: "Custom Security Tooling"
+      path: "/custom-security-tooling/"
+      summary: "Fuzzers, analyzers and AI checks built for your system, with results that land next to everything else we know about it."
+      title: "When no tool can see it, we build one that can."
+      lead:
+        - "We build the fuzzers, analyzers and instrumentation needed to investigate your system."
+        - "What the tools find is reported through the LESIS API and lands next to your code, assets and telemetry, so a crash from a fuzzer or a match from an analyzer is correlated with the rest of the program instead of sitting in its own console."
+      facts:
+        - value: "Fuzzers"
+          text: "Harnesses around your formats, protocols and interfaces, reaching code paths ordinary tests never touch."
+        - value: "Analyzers"
+          text: "Static analysis written for your stack, your frameworks and the mistakes your codebase tends to repeat."
+        - value: "Measured"
+          text: "Each AI-based check measured against the cases it must catch before your team relies on it."
+        - value: "Correlated"
+          text: "Results reported to the platform and linked to the assets and repositories they affect."
+      work:
+        display: "Some weaknesses only show up under a tool built to find them."
+        text:
+          - >-
+            We develop tools around specific formats, interfaces and behaviors, from test harnesses to custom analysis. The scope defines what the tool must examine and how your team will use it, whether for a focused investigation or for testing that runs on every build.
+          - >-
+            Some of that work runs on language models, where they do better than a fixed rule: reviewing changes for security-relevant behavior before they merge, triaging analyzer output against the code it points to, or testing your own model-based features for prompt injection and data exposure. Each one is measured against the cases it must catch before your team relies on it.
+      pillars:
+        sources:
+          title: "Tool output, in context."
+          text: "Results arrive through the documented LESIS API and become findings with evidence, severity and a deadline, linked to the assets and repositories they affect, next to what code review, research and your telemetry already say about them."
+          points: ["Results reported through the LESIS API", "Linked to assets and repositories", "Triaged, owned and retested like any finding"]
+        engineers:
+          title: "The people who built it."
+          text: "The engineers behind each tool stay reachable: to tune it when your system changes, to explain a result, or to extend it to a new component. A named LESIS advisor keeps track of what each tool covers."
+          points: ["Tuning as your system evolves", "Help reading what the tool reports", "Extensions scoped with your team"]
+        ai:
+          title: "Where a fixed rule falls short."
+          text: "Some checks run on language models, under the same rules as the platform: secrets masked before code reaches a model, read-only access to your repositories, and the option to run the model on your own infrastructure."
+          points: ["Security review of changes before they merge", "Triage of analyzer output against the code", "Prompt injection and data exposure testing"]
+      steps_title: "From a question no tool answers <br>to a tool your team runs."
+      steps:
+        - title: "Problem"
+          text: "We start from what needs to be examined, a format, an interface or a behavior, and how your team will use the result."
+        - title: "Build"
+          text: "We write the harness, analyzer or instrumentation, and run it against your system while we build it."
+        - title: "Measure"
+          text: "Each tool is measured against the cases it must catch, including known bugs it should find again."
+        - title: "Run"
+          text: "The tool runs in your pipeline or on demand, its results land on the platform, and we keep it tuned as your system changes."
+      closing:
+        title: ["Look deeper", "than any tool", "you can buy."]
+        text: "Tell us what you need to examine and where existing tools fall short. We will tell you what we would build."
+
+    incident_investigations:
+      name: "Incident Investigations"
+      path: "/incident-investigations/"
+      summary: "We join the team handling an incident to prove how the intrusion began, crossing your logs, traces, deployments and code."
+      title: "How they got in. Proven, not presumed."
+      lead:
+        - "We do not run the response. We join the team that does for one question: how the intrusion began, proven rather than presumed."
+        - "We cross your logs and traces, the history of what was deployed when, the asset graph and the source code in one place. A suspicious request is traced back to the line of code that made it possible, and the timeline shows since when the door was open."
+      facts:
+        - value: "Crossed"
+          text: "Logs, traces, deployments and code read together, not one console at a time."
+        - value: "Traced"
+          text: "From a suspicious request or log line to the code that made the intrusion possible."
+        - value: "Proven"
+          text: "The path is reproduced, not inferred, so the conclusion holds when someone questions it."
+        - value: "Honest"
+          text: "When there is nothing technical to prove, we say so before the work starts."
+      work:
+        display: "Not a narrative. A finding."
+        text:
+          - >-
+            Containment, eradication and communication belong to the team already handling the incident, and we do not take them over. We take the evidence back to the specific weakness that made the intrusion possible. With your telemetry, deployment history and code connected, that search moves fast: we can see which requests reached a component, which version was live at the time and which code path they exercised, and gaps in the data are recorded as gaps rather than filled with guesses.
+          - >-
+            What comes out is an entry point with evidence, a severity, a deadline and a retest, linked to the affected systems and to the investigation timeline. AI then checks whether the same weakness exposes anything this incident did not touch. When the way in is already understood, or nothing technical was exploited at all, there is nothing for us to prove, and we say so before the work starts.
+      pillars:
+        sources:
+          title: "Every trace of the intrusion, in one place."
+          text: "Logs and spans from Datadog or New Relic, verified deployment events, the repositories of the affected services and the asset graph, joined to the investigation's own timeline, attachments and the people involved."
+          points: ["Logs, spans and deployment history", "Source code of the affected services", "Investigation timeline and evidence"]
+        engineers:
+          title: "Engineers beside your responders."
+          text: "Our engineers join the team already handling the incident without taking over containment or communication. They follow the evidence across every source, reproduce the path and stay until the weakness is fixed and retested."
+          points: ["Works alongside your response team", "Reproduces the path before concluding", "Follows the fix through to the retest"]
+        ai:
+          title: "From a symptom to the code, fast."
+          text: "Describe the suspicion with the request, the logs or the URL, and AI searches the code those details point to, verifying each lead with the same checks as a deep scan. It then correlates the entry point with your other findings into attack paths. An analyst confirms every step."
+          points: ["Search from a request or log line to the code", "Telemetry windows checked, gaps recorded", "Attack paths from the entry point"]
+      steps_title: "From the first evidence <br>to a closed door."
+      steps:
+        - title: "Assess"
+          text: "Before any work starts, we look at what is already known and tell you whether there is a technical entry point to prove."
+        - title: "Connect"
+          text: "We connect telemetry, deployments and code read-only, scoped to the systems and the time window involved."
+        - title: "Trace and reproduce"
+          text: "We take the evidence back to the specific weakness and demonstrate it by reproducing the path."
+        - title: "Close"
+          text: "The entry point is recorded as a finding with a severity and a deadline, fixed by your team and retested by ours."
+      closing:
+        title: ["Know how it began.", "Make sure", "it ends there."]
+        text: "Tell us what happened and what you already know. We will tell you, before the work starts, whether there is something for us to prove."
+
+    due_diligence:
+      name: "Due Diligence"
+      path: "/due-diligence/"
+      summary: "We assess a company, codebase or product before you commit, combining its code, infrastructure and vendor evidence on the deal's timeline."
+      title: "Know what you are buying before you own it."
+      lead:
+        - "We assess what a transaction brings with it, a company, a codebase or a product you are about to adopt, on the timeline the transaction allows."
+        - "Whatever access the deal grants, the target's repositories, its infrastructure, its answers to a security questionnaire and the documents it publishes, is combined in one place. AI reads the most exposed code first, so the picture is useful from the first days rather than at the end."
+      facts:
+        - value: "Fast"
+          text: "The most exposed parts of the code first, then the rest as time and access allow."
+        - value: "Combined"
+          text: "Code, infrastructure, questionnaire answers and documents assessed together."
+        - value: "Neutral"
+          text: "No relationship with the vendor of a product you are evaluating."
+        - value: "Lasting"
+          text: "The findings carry over to whoever owns the system after closing."
+      work:
+        display: "A deadline, limited access and a decision that cannot wait."
+        text:
+          - >-
+            A decision to acquire, invest in or adopt something is made under a deadline and usually with less access than an ordinary engagement. We work within both. Before a deal closes we establish the security posture of what is being bought to the depth the available access permits, and separate what is merely untidy from what becomes expensive later.
+          - >-
+            Once it closes, the same engineers examine the acquired systems with full access and state what has to be resolved before they are connected to yours. The same work applies when you are evaluating a product rather than a company: we assess it on your behalf, with no relationship to its vendor.
+      pillars:
+        sources:
+          title: "Everything the deal lets you see."
+          text: "The target's repositories, read-only; its assets and how they connect; its answers and evidence in a vendor assessment; and the certificates and reports it publishes. Each source fills in what the others cannot show."
+          points: ["Repositories, read-only", "Vendor questionnaire and evidence", "The target as its own organization on LESIS"]
+        engineers:
+          title: "Findings translated into the decision."
+          text: "Our engineers decide where to look as the evidence comes in, rather than following a fixed questionnaire, and a named LESIS advisor turns what they find into what matters for the deal: what is untidy, what becomes expensive, what must be fixed before integration."
+          points: ["Briefings for the deal team", "Untidy separated from expensive", "What must be fixed before integration"]
+        ai:
+          title: "The whole codebase, on the deal's clock."
+          text: "AI maps each application and starts with the most exposed fifth of the code, so the riskiest parts are covered early, then goes through the rest. Only what a second review confirms is reported, and secrets are judged without the AI seeing their value."
+          points: ["Most exposed code first", "Findings verified before they are reported", "The model can run on your own infrastructure"]
+      steps_title: "From the data room <br>to the day the systems are joined."
+      steps:
+        - title: "Access"
+          text: "We agree on what we can see before closing and plan the work around the deadline the deal sets."
+        - title: "Assess"
+          text: "Engineers and AI examine the code, infrastructure and vendor evidence to the depth the access permits."
+        - title: "Decide"
+          text: "Findings are sorted by what they mean for the transaction, and your advisor walks the deal team through them."
+        - title: "Integrate"
+          text: "After closing, we examine the acquired systems with full access and state what must be resolved before integration."
+      closing:
+        title: ["Price the risk", "before you", "sign."]
+        text: "Tell us what you are evaluating and when the decision is due. We will tell you what can be assessed in that time."
+
+    consultancy:
+      name: "Consultancy"
+      path: "/consultancy/"
+      summary: "Advice on architecture, trust boundaries and migrations, grounded in your code, your findings and how your systems really connect."
+      title: "Advice grounded in how your systems really work."
+      lead:
+        - "We advise on the decisions that are cheapest to change early: how a system is structured, where its trust boundaries fall and which controls each boundary requires."
+        - "The advice does not start from a questionnaire. We read your code, your asset graph, your open findings and the root causes behind them, so a recommendation addresses the pattern your systems actually repeat."
+      facts:
+        - value: "Grounded"
+          text: "Recommendations built on your code, inventory and findings, not on a generic framework."
+        - value: "Early"
+          text: "Advice before a control is built, while changing it still costs a conversation."
+        - value: "Recorded"
+          text: "Decisions kept in LESIS Knowledge, linked to the assets and repositories they govern."
+        - value: "Verified"
+          text: "A later assessment of the same system can check that the design held."
+      work:
+        display: "The same rigor for a proposal as for a finished product."
+        text:
+          - >-
+            We work alongside your engineers on a new system, a control, a migration or a vendor's proposal. Because your repositories, inventory and history of findings are connected, we can see which weaknesses keep returning and which shared component causes them, and aim the advice there.
+          - >-
+            The engagement extends to the questions that follow: reviewing a design as it evolves, advising on a control before it is built, or sitting with a team through a migration. Each decision is recorded next to the systems it governs, where a later assessment can verify that the design held.
+      pillars:
+        sources:
+          title: "Your history, not a template."
+          text: "Source code, the asset graph, open and closed findings, root-cause analyses, and the policies and threat models in LESIS Knowledge. The advice starts from what your systems do and what has already gone wrong."
+          points: ["Code and asset graph", "Findings and their root causes", "Policies and threat models"]
+        engineers:
+          title: "One engineer, the whole history."
+          text: "A named LESIS advisor is your consultant from the first question to the migration, with the freedom to look anywhere in your data for the answer, and reachable from inside the platform without opening a new engagement for every question."
+          points: ["A named engineer for your organization", "Email or a booked call from the app", "Context carried from one question to the next"]
+        ai:
+          title: "Patterns you would not see by hand."
+          text: "AI groups findings by the shared component or control behind them and reads every code change once the design becomes real, so the systemic decisions surface and new weaknesses arrive as findings instead of surprises."
+          points: ["Root causes across findings", "AI code review on every change", "Fixes checked against the current code"]
+      steps_title: "From the question <br>to a decision your engineers can implement."
+      steps:
+        - title: "Question"
+          text: "We start from the decision in front of you: a new system, a control, a migration or a vendor's proposal."
+        - title: "Read"
+          text: "We read the code, inventory and findings it touches, and map trust boundaries and data flows."
+        - title: "Decide"
+          text: "We recommend, explain the trade-offs and record the decision, linked to what it governs."
+        - title: "Follow"
+          text: "Your advisor stays for the questions that follow, and a later assessment can verify the design held."
+      closing:
+        title: ["Decide it now,", "while it is still", "cheap to change."]
+        text: "Tell us about the decision in front of you. We will tell you how we would approach it and who on our team would work on it."
+
+    managed_program:
+      name: "Managed Program"
+      path: "/managed-program/"
+      summary: "LESIS runs your security program alongside your team, with every source connected and the work done continuously."
+      title: "Your security program, run continuously, with every source connected."
+      lead:
+        - "LESIS runs your security program on the platform, alongside your team, continuously rather than in one-off engagements."
+        - "Code, telemetry, tickets, disclosure reports, vendors and inventory are connected once and read together from then on. LESIS engineers do the work, AI does the reading, and what reaches your team is a decision or a fix, not a queue."
+      facts:
+        - value: "Connected"
+          text: "Code, telemetry, Jira, disclosure reports and vendors on one record."
+        - value: "Continuous"
+          text: "Findings, reports and inventory handled as they arrive, not saved up for the next review."
+        - value: "Closed"
+          text: "Findings triaged, followed up with their owners, retested and closed."
+        - value: "Compared"
+          text: "Your posture benchmarked against other organizations on LESIS, none of them named."
+      work:
+        display: "A standing operation, not an engagement."
+        text:
+          - >-
+            We run what the platform covers: findings and their deadlines, the disclosure channel outside researchers report through, vendor assessments, the inventory, runbooks and policies, and the reporting to leadership. Because every source is connected, a new report is checked against the code and the telemetry the day it arrives, and nothing waits for the next engagement to be looked at.
+          - >-
+            You do not add headcount. Findings reach your engineers in Jira, where they already work, with the status kept in step both ways, and they step in only when a fix needs them. What they learn goes into the record, so the next decision starts from it.
+      pillars:
+        sources:
+          title: "Your whole program, connected."
+          text: "Repositories, Datadog or New Relic telemetry, Jira, the public disclosure page, vendor assessments, the asset inventory and LESIS Knowledge, with posture fed to your own Grafana if leadership lives there."
+          points: ["Code, telemetry and Jira, in step", "Disclosure intake and vendor assessments", "Posture in LESIS or in your Grafana"]
+        engineers:
+          title: "Engineers who run it."
+          text: "A named LESIS advisor leads the program with you: sets priorities, follows up on what is overdue, and brings in our researchers for a deeper assessment or an investigation when the evidence calls for one."
+          points: ["Priorities set with your team", "Overdue findings followed up with their owners", "Deeper assessments when a system calls for one"]
+        ai:
+          title: "Reads everything, decides nothing."
+          text: "AI reviews code as it changes, checks findings against telemetry, correlates them into attack paths and root causes, and retests code fixes automatically. LESIS analysts confirm or dismiss every proposal, so your team sees only what holds."
+          points: ["AI code review on every change", "Attack paths and root causes", "Automatic retests for code findings"]
+      steps_title: "From onboarding <br>to a program that runs every day."
+      steps:
+        - title: "Connect"
+          text: "We connect your repositories, telemetry and Jira read-only, record your assets and set deadlines per severity with your team."
+        - title: "Triage"
+          text: "Existing findings and disclosure reports are triaged, duplicates closed, and each one assigned to its owner."
+        - title: "Run"
+          text: "Every day: findings followed up and retested, vendors assessed, inventory, runbooks and policies kept current."
+        - title: "Report"
+          text: "Posture, time to fix and the benchmark reported to leadership, with the next priorities agreed with your team."
+      closing:
+        title: ["Stop rebuilding", "what is", "already known."]
+        text: "Tell us how your program runs today and which tools hold its data. We will show you what it looks like with LESIS running it alongside your team."
 
 # --- Press kit ------------------------------------------------------------------
 press:

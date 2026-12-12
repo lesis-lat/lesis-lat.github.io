@@ -19,6 +19,13 @@
           <a href="{% include localized-url.html path="/terms-of-use.html" %}">{{ t.footer.terms }}</a>
         </div>
         <div>
+          <h3>{{ t.footer.offerings }}</h3>
+          {%- for key in t.services.order %}
+          {%- assign service = t.services.items[key] %}
+          <a href="{% include localized-url.html path=service.path %}">{{ service.name }}</a>
+          {%- endfor %}
+        </div>
+        <div>
           <h3>{{ t.footer.models }}</h3>
           <a href="{% include localized-url.html path="/mythos/" %}">{{ t.footer.mythos }}</a>
           <a href="{% include localized-url.html path="/daybreak/" %}">{{ t.footer.daybreak }}</a>

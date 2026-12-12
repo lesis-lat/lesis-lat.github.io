@@ -175,6 +175,15 @@
       <li class="reveal" style="--i:{{ forloop.index0 }}"><h3>{{ item.title }}</h3><p>{{ item.text }}</p></li>
       {%- endfor %}
     </ol>
+    <nav class="people-services reveal" aria-labelledby="people-services-label">
+      <p id="people-services-label" class="people-services-label">{{ h.people.services_label }}</p>
+      <ul>
+        {%- for key in t.services.order %}
+        {%- assign service = t.services.items[key] %}
+        <li><a class="text-link" href="{% include localized-url.html path=service.path %}">{{ service.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
   </div>
 </section>
 
@@ -197,6 +206,7 @@
         {%- for paragraph in h.ways.managed.lead %}
         <p class="way-lead">{{ paragraph }}</p>
         {%- endfor %}
+        <a class="text-link way-more" href="{% include localized-url.html path=t.services.items.managed_program.path %}">{{ t.services.more_link }}</a>
         <a class="button button-light" href="mailto:contact@lesis.lat?subject={{ t.cta.managed_program_subject | uri_escape }}">{{ t.cta.start_conversation }}</a>
       </div>
     </div>

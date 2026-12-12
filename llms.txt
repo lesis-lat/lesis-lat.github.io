@@ -53,7 +53,7 @@ A documented REST API covers the platform, with keys bound to one organization a
 
 ## Enterprise
 
-Multi-organization (business units and subsidiaries, each with its own deadlines, seen together when needed), eight roles enforced by the server, an audit trail of changes, guest access, benchmark, two-step sign-in with administrator-approved accounts, least privilege on code connections (read-only access, GitHub tokens limited to the repository being scanned, encrypted credentials), and deadlines per severity with an email digest of what is past due.
+Multi-organization (business units and subsidiaries, each with its own deadlines, seen together when needed), eight roles enforced by the server, an audit trail of changes, guest access, benchmark, sign-in with a password and a passkey or hardware security key such as a YubiKey (an emailed one-time code only until one is added; administrators can refuse synced passkeys), re-confirmation for sensitive changes, administrator-approved accounts, least privilege on code connections (read-only access, GitHub tokens limited to the repository being scanned, encrypted credentials), and deadlines per severity with an email digest of what is past due.
 
 ---
 
@@ -63,6 +63,20 @@ Multi-organization (business units and subsidiaries, each with its own deadlines
 - Managed: LESIS runs the security program on the platform alongside the team: findings triaged, chased, retested and closed; disclosure reports triaged as they arrive; inventory, runbooks and policies kept current; posture benchmarked against other organizations.
 
 LESIS engineers also run vulnerability research, architecture reviews and incident investigations when a system needs one, with every finding landing in the same record. Consultancies can deliver LESIS under their own brand, or refer clients, through the LESIS Partnership Program.
+
+---
+
+## Services
+
+LESIS services combine the client's own data sources, connected read-only, and work across all of them at once with AI doing the reading: source code (GitHub, GitLab, Bitbucket), production logs and traces (Datadog, New Relic), verified deployment history, Jira (status kept in step both ways), the asset inventory and graph, policies and threat models, disclosure reports, vendor assessments and any tool that reports through the API. A vulnerability in the code can be checked against production telemetry, and a suspicious request traced back to the code that made it possible.
+
+- Security Engineering (https://lesis.lat/security-engineering/): architecture, security controls and SSDLC, with design reviews grounded in the real repositories and asset graph; SAST, DAST and SCA tuned for the CI/CD pipeline, and AI code review on every change.
+- Consultancy (https://lesis.lat/consultancy/): advice on architecture, trust boundaries, controls and migrations, grounded in the client's code, inventory, findings and their root causes; decisions recorded in LESIS Knowledge next to the systems they govern, with the same named advisor across questions.
+- Vulnerability Research (https://lesis.lat/vulnerability-research/): several engineers on the same system at once (application and infrastructure testing, code and architecture review, reverse engineering, exploit development); each vulnerability confirmed by a second engineer and checked against production telemetry for signs of earlier exploitation; AI correlates findings into attack paths and root causes; fixes are retested.
+- Custom Security Tooling (https://lesis.lat/custom-security-tooling/): fuzzers, analyzers, instrumentation and language-model checks measured against the cases they must catch; results reported through the API and correlated with code, assets and telemetry.
+- Incident Investigations (https://lesis.lat/incident-investigations/): LESIS does not run the response; it joins the team that does to prove how the intrusion began, crossing logs, traces, deployment history, the asset graph and the source code. The entry point becomes a finding linked to the affected systems and the investigation timeline.
+- Due Diligence (https://lesis.lat/due-diligence/): security assessment of a company, codebase or product before and after a transaction, combining repositories, infrastructure, vendor questionnaire answers and shared documents; AI reads the most exposed code first; no relationship to the vendor.
+- Managed Program (https://lesis.lat/managed-program/): LESIS runs the security program continuously with every source connected: findings triaged, followed up, retested and closed (in LESIS or in Jira), disclosure reports triaged, vendors assessed, inventory, runbooks and policies kept current, posture reported against a benchmark and optionally to the client's Grafana.
 
 ---
 

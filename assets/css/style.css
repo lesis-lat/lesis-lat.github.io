@@ -1692,6 +1692,11 @@
     color: rgba(255, 255, 255, 0.75);
   }
 
+  .way-more {
+    align-self: flex-start;
+    margin: 0 0 2rem;
+  }
+
   .svc {
     border-top: 1px solid var(--line);
   }
@@ -2023,7 +2028,7 @@
 
   .site-footer-cols {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 2rem;
   }
 
@@ -3310,6 +3315,180 @@
     .frontier-compare li { padding: 1.75rem 1.25rem; }
     .frontier-compare dl { grid-template-columns: 1fr; gap: 0.35rem; }
     .frontier-compare dd { margin-bottom: 0.9rem; }
+  }
+
+  .people-services {
+    margin: 3.5rem 0 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .people-services-label {
+    margin: 0 0 1rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.72rem, 11px);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .people-services ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* Service pages (_includes/pages/service.html). */
+  .service-sources {
+    margin: 0 0 3rem;
+    text-align: center;
+  }
+
+  .service-sources .service-sources-label {
+    margin: 0 0 1rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.72rem, 11px);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .service-sources ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    max-width: 56rem;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+  }
+
+  .service-sources li {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.75rem, 11px);
+    letter-spacing: 0.02em;
+    color: var(--ink);
+  }
+
+  .service-pillars {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .service-pillar {
+    display: flex;
+    flex-direction: column;
+    padding: 2.5rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+
+  .service-pillar-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 1.75rem;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.72rem, 11px);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .service-pillar-label .icon {
+    width: 1.35rem;
+    height: 1.35rem;
+    color: var(--ink);
+  }
+
+  .service-pillar h3 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.4rem, 2vw, 1.75rem);
+    font-weight: 300;
+    line-height: 1.2;
+  }
+
+  .service-pillar-text {
+    margin: 0 0 2rem;
+    font-size: 0.98rem;
+    font-weight: 300;
+    line-height: 1.65;
+    color: var(--text-soft);
+  }
+
+  .service-pillar .feature-points {
+    margin-top: auto;
+  }
+
+  .service-more {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem 2.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .service-more a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .service-more h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  .service-more p {
+    margin: 0 0 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--text-soft);
+  }
+
+  .service-more .text-link {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+
+  .service-more a:hover .text-link {
+    opacity: 0.6;
+  }
+
+  .service-more a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 6px;
+  }
+
+  @media (max-width: 1080px) {
+    .service-pillars { grid-template-columns: 1fr; }
+    .service-more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 760px) {
+    .service-pillar { padding: 1.75rem 1.25rem; }
+    .service-more { grid-template-columns: 1fr; }
   }
 
   body.landing .statement > .wrap > .eyebrow {

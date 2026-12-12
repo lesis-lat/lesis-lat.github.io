@@ -46,6 +46,7 @@ footer:
   daybreak: "OpenAI Daybreak"
   frontier: "Mythos y Daybreak"
   onprem: "IA on-premises"
+  offerings: "Servicios"
   company: "Empresa"
   about: "Sobre LESIS"
   partnership: "Alianzas"
@@ -109,7 +110,7 @@ home:
         height: 900
         screen: "Code repositories"
         alt: "Repositorios de código en LESIS: al abrir payments-api aparecen la búsqueda de secretos y la revisión de código con IA, donde cinco posibles vulnerabilidades pasaron por una segunda revisión y una se confirmó, y después los hallazgos vinculados."
-      - label: "Cadenas de explotación y causas raíz"
+      - label: "Caminos de ataque y causas raíz"
         title: "Mira cómo los hallazgos se vuelven ataques reales."
         text: "La IA encadena hallazgos abiertos en caminos de ataque y los agrupa por la corrección que comparten. Los analistas editan, agregan o descartan cada paso, y cada cambio queda marcado con quién lo hizo."
         points: ["Caminos de ataque entre hallazgos y activos", "Causas raíz que cierran varios hallazgos a la vez", "Pasos editados o creados por personas, señalados", "Modo presentación a pantalla completa y editor YAML"]
@@ -191,8 +192,8 @@ home:
         text: "Tus métricas de remediación junto a la mediana y los cuartiles de otras organizaciones en LESIS, sin nombrar a ninguna."
       - title: "El valor del programa"
         text: "Cuánto valdrían tus hallazgos, con precio por severidad a partir de datos de bug bounty o de los valores que defina tu organización."
-      - title: "Inicio de sesión en dos pasos"
-        text: "Contraseña y código de un solo uso enviado por correo. Las cuentas nuevas esperan la aprobación de un administrador."
+      - title: "Passkeys y llaves de seguridad"
+        text: "Contraseña y, después, una passkey o una llave física como YubiKey; el código por correo es solo un respaldo hasta que agregues una. Los cambios sensibles vuelven a pedir la llave, los administradores pueden rechazar passkeys sincronizadas y las cuentas nuevas esperan aprobación."
       - title: "Mínimo privilegio en tu código"
         text: "Acceso de solo lectura a los repositorios, tokens de GitHub limitados al repositorio analizado y credenciales guardadas cifradas."
       - title: "Plazos que tú defines"
@@ -203,6 +204,7 @@ home:
     display: "Ingenieros detrás de cada hallazgo."
     text: >-
       LESIS está construida y respaldada por un laboratorio de investigación en seguridad. Tu organización tiene un asesor de LESIS con nombre, y los mismos ingenieros revisan lo que la IA propone, hacen el triaje de lo que envían investigadores externos y conducen evaluaciones más profundas cuando un sistema lo necesita.
+    services_label: "Servicios"
     items:
       - title: "Tu asesor"
         text: "Un ingeniero de LESIS con nombre, dedicado a tu organización, accesible desde la plataforma y que conoce tu contexto."
@@ -590,6 +592,396 @@ onprem:
   closing:
     title: ["Lleva el modelo a tu código,", "no tu código", "al modelo."]
     text: "Cuéntanos dónde vive tu código. Te diremos qué hace falta para correr LESIS ahí."
+
+# --- Service pages ---------------------------------------------------------------
+# /security-engineering/, /consultancy/, /vulnerability-research/,
+# /custom-security-tooling/, /incident-investigations/, /due-diligence/ and
+# /managed-program/ share _includes/pages/service.html.
+# Each page's front matter names its entry in items; order sets the order of
+# the footer links and of "Other services".
+services:
+  eyebrow: "Servicios"
+  request: "Hablar con un ingeniero"
+  how_link: "Cómo cruzamos tus datos"
+  facts_eyebrow: "Qué cambia"
+  work_eyebrow: "El trabajo"
+  steps_eyebrow: "Paso a paso"
+  more_eyebrow: "Otros servicios"
+  more_link: "Más información"
+  delivery:
+    eyebrow: "Tus datos, combinados"
+    title: "Todas tus fuentes, <br>leídas como un solo sistema."
+    intro: >-
+      Tu código, la telemetría de producción, los despliegues, los tickets, el inventario y la documentación suelen vivir en una docena de herramientas, y un proyecto solo ve la parte que le entregan. Nosotros conectamos todo en modo de solo lectura y trabajamos sobre todas las fuentes a la vez: una vulnerabilidad en el código se contrasta con tus logs de producción, una alerta se rastrea hasta la línea que la causó y cada pregunta sigue la evidencia hasta donde lleve. La IA hace la lectura, así que la profundidad llega sin la espera.
+    sources_label: "Fuentes que combinamos"
+    sources: ["GitHub, GitLab, Bitbucket", "Datadog, New Relic", "Historial de despliegues", "Jira", "Inventario de activos", "Políticas y modelos de amenazas", "Reportes de divulgación", "Evaluaciones de proveedores", "Tus herramientas, por la API"]
+    order: ["sources", "engineers", "ai"]
+    labels:
+      sources: "Qué combinamos"
+      engineers: "Nuestros ingenieros"
+      ai: "IA"
+    icons:
+      sources: "layers"
+      engineers: "person"
+      ai: "spark"
+  order: ["security_engineering", "consultancy", "vulnerability_research", "custom_tooling", "incident_investigations", "due_diligence", "managed_program"]
+  items:
+    security_engineering:
+      name: "Ingeniería de seguridad"
+      path: "/security-engineering/"
+      summary: "Arquitectura, controles de seguridad y SSDLC decididos con tus ingenieros a partir del código y la infraestructura que realmente operas."
+      title: "Seguridad diseñada sobre el sistema que realmente operas."
+      lead:
+        - "Trabajamos junto a tus ingenieros en la arquitectura, los controles de seguridad y el ciclo de desarrollo seguro de un producto mientras evoluciona."
+        - "Las revisiones de diseño parten de tus repositorios reales, del grafo de activos y de la salida del pipeline, no de un diagrama que quedó desactualizado hace meses. La IA lee cada cambio en cuanto entra, así que una decisión tomada en la revisión se comprueba en el código que viene después."
+      facts:
+        - value: "Real"
+          text: "Revisiones de diseño hechas sobre tus repositorios y el grafo de activos, no sobre una diapositiva."
+        - value: "Ajustado"
+          text: "SAST, DAST y SCA elegidos para tu stack, con umbrales que solo rompen el build cuando deben."
+        - value: "Vinculado"
+          text: "Modelos de amenazas conectados a los activos, repositorios y hallazgos que describen."
+        - value: "Continuo"
+          text: "Cada cambio leído por la revisión de código con IA y reportado solo cuando una segunda revisión lo confirma."
+      work:
+        display: "La seguridad cuesta menos mientras el sistema todavía se está diseñando."
+        text:
+          - >-
+            Revisamos diseños, mapeamos límites de confianza y flujos de datos y ayudamos a tu equipo a evaluar decisiones de seguridad antes y durante la implementación: un sistema nuevo, una migración o un cambio en un producto existente. Como tus repositorios y tu infraestructura están conectados, la revisión cubre lo que de verdad existe, incluidos los servicios que nadie dibujó.
+          - >-
+            También integramos la seguridad en el ciclo de desarrollo (SSDLC). Seleccionamos, implementamos y ajustamos SAST, DAST y SCA para tu stack y tu pipeline de CI/CD, definimos los umbrales en los que falla un build y clasificamos lo que reportan las herramientas junto con la revisión de código con IA, para que los ingenieros reciban hallazgos reales y no un aluvión de alertas. Cuando encaja, usamos herramientas que mantenemos, como <a href="https://github.com/lesis-lat/security-gate" target="_blank" rel="noopener noreferrer">Security Gate</a>.
+      pillars:
+        sources:
+          title: "El diseño, el código y la infraestructura, lado a lado."
+          text: "Repositorios de GitHub, GitLab o Bitbucket, el inventario de activos y cómo se conectan, la salida de los escáneres de tu pipeline y los modelos de amenazas en LESIS Knowledge, todo en el mismo registro."
+          points: ["Repositorios en solo lectura, siempre sincronizados", "Grafo de activos con los sistemas expuestos a internet marcados", "Resultados del pipeline por la API"]
+        engineers:
+          title: "Revisiones que van adonde está el riesgo."
+          text: "Nuestros ingenieros no se limitan al diagrama que recibieron. Siguen un flujo de datos hasta el código, verifican qué servicios están expuestos y contrastan las premisas con lo que está en producción. Un asesor dedicado de LESIS conserva el contexto de una revisión a la siguiente."
+          points: ["Revisiones de diseño y arquitectura", "Modelos de amenazas escritos con tu equipo", "Un asesor dedicado entre revisiones"]
+        ai:
+          title: "Cada cambio, leído."
+          text: "La IA mapea cada aplicación, sigue los datos desde donde entran hasta donde se usan y solo reporta lo que confirma una segunda revisión, más rigurosa. Cuando entra una corrección, la IA comprueba el hallazgo contra el código actual."
+          points: ["Revisión incremental de lo que cambió", "Verificado antes de reportar", "Secretos evaluados sin que la IA vea el valor"]
+      steps_title: "Del primer diagrama <br>a cada commit que le sigue."
+      steps:
+        - title: "Conectar"
+          text: "Conectamos tus repositorios en solo lectura y registramos los activos del alcance, para que la revisión parta del sistema tal como es."
+        - title: "Revisión de diseño"
+          text: "Mapeamos límites de confianza y flujos de datos con tus ingenieros, revisamos los controles y registramos el modelo de amenazas, vinculado a lo que cubre."
+        - title: "Pipeline"
+          text: "Seleccionamos y ajustamos SAST, DAST y SCA, definimos los umbrales que rompen el build y clasificamos lo que reportan las herramientas."
+        - title: "A medida que evoluciona"
+          text: "La IA revisa cada cambio, los hallazgos tienen plazo y tu asesor revisa las premisas a medida que el producto crece."
+      closing:
+        title: ["Construye con seguridad", "mientras todavía", "está en la pizarra."]
+        text: "Cuéntanos qué estás construyendo y hacia dónde va. Te mostraremos qué conectaríamos primero y cómo funcionarían las revisiones."
+
+    vulnerability_research:
+      name: "Investigación de vulnerabilidades"
+      path: "/vulnerability-research/"
+      summary: "Varios ingenieros atacan tu sistema a la vez, con el código, la infraestructura y la telemetría de producción a mano."
+      title: "Descubre dónde se rompe. Y si ya se rompió."
+      lead:
+        - "Investigamos cómo se puede comprometer tu sistema, con evidencia reproducible y orientación para la corrección."
+        - "La investigación no se hace a ciegas. Los ingenieros trabajan con el código fuente, el grafo de activos y, cuando los conectas, tus logs y trazas de producción, así que una vulnerabilidad se puede contrastar con el tráfico real: si fue alcanzada, desde dónde y desde qué despliegue."
+      facts:
+        - value: "Acotado"
+          text: "A partir de tu modelo de amenazas y tu superficie de ataque, no de un checklist genérico."
+        - value: "Demostrado"
+          text: "Cada vulnerabilidad confirmada por más de un ingeniero, con evidencia que tu equipo puede reproducir."
+        - value: "Contrastado"
+          text: "Con la telemetría de producción, para saber si la falla ya fue alcanzada."
+        - value: "Encadenado"
+          text: "Hallazgos correlacionados en rutas de ataque, para que veas lo que exponen juntos."
+      work:
+        display: "Una lista de problemas no es una evaluación. La ruta de un atacante por tu sistema sí lo es."
+        text:
+          - >-
+            Definimos el alcance a partir del modelo de amenazas y la superficie de ataque del producto. Según el sistema, el trabajo combina pruebas de aplicación e infraestructura, revisión de arquitectura y de código, ingeniería inversa y desarrollo de exploits. Varios especialistas trabajan en el mismo sistema al mismo tiempo, cada uno con una formación distinta: más componentes examinados, menos puntos ciegos individuales y hallazgos validados entre pares antes de registrarse.
+          - >-
+            Como el código, el inventario y tu telemetría están en el mismo registro, un hallazgo no se queda en "esto es vulnerable". Lo seguimos hasta lo que alcanza, lo encadenamos con otras fallas y buscamos en tus logs y trazas señales de que ya fue explotado, separando nuestras pruebas autorizadas de todo lo demás.
+      pillars:
+        sources:
+          title: "El código, la superficie de ataque y el tráfico real."
+          text: "Código fuente de tus repositorios, el grafo de activos con lo que está expuesto a internet, hallazgos anteriores y reportes de divulgación, y logs y spans de producción de Datadog o New Relic, con el historial de qué se desplegó y cuándo."
+          points: ["Código fuente y grafo de activos", "Logs, spans e historial de despliegues", "Hallazgos anteriores y reportes de divulgación"]
+        engineers:
+          title: "Varios investigadores, ningún guion fijo."
+          text: "Los ingenieros se mueven con libertad entre las pruebas de caja negra, el código y la telemetría, siguiendo una falla hasta donde lleve en lugar de completar un checklist. Cada vulnerabilidad se reproduce y la confirma un segundo ingeniero antes de llegar a tu equipo."
+          points: ["Varios especialistas en el mismo sistema", "Desarrollo de exploits cuando el impacto está en duda", "Correcciones verificadas de nuevo antes de cerrar el hallazgo"]
+        ai:
+          title: "Explotabilidad, cadenas y causas raíz."
+          text: "La IA contrasta una vulnerabilidad confirmada con las ventanas de telemetría que autorizas, correlaciona los hallazgos abiertos en rutas de ataque y los agrupa por la corrección que comparten. Los analistas confirman, editan o descartan cada paso."
+          points: ["Explotabilidad comprobada en la telemetría", "Rutas de ataque entre hallazgos y activos", "Causas raíz que cierran varios hallazgos a la vez"]
+      steps_title: "Del modelo de amenazas <br>a la prueba de la corrección."
+      steps:
+        - title: "Alcance"
+          text: "Definimos la evaluación a partir del modelo de amenazas y la superficie de ataque, y conectamos las fuentes que la van a sustentar."
+        - title: "Investigación"
+          text: "Varios ingenieros trabajan en el sistema a la vez: pruebas de aplicación e infraestructura, revisión de código y arquitectura, ingeniería inversa."
+        - title: "Demostración"
+          text: "Cada vulnerabilidad se reproduce, la confirma un segundo ingeniero y se contrasta con la telemetría en busca de explotación previa."
+        - title: "Cierre"
+          text: "Los hallazgos llegan a sus responsables con plazo, en LESIS o en Jira; la corrección se verifica de nuevo y el hallazgo solo se cierra cuando se sostiene."
+      closing:
+        title: ["Encuéntralo antes", "de que otra persona", "lo haga."]
+        text: "Cuéntanos qué sistema te preocupa más. Te diremos cómo definiríamos el alcance de la investigación y qué fuentes te pediríamos conectar."
+
+    custom_tooling:
+      name: "Herramientas de seguridad a la medida"
+      path: "/custom-security-tooling/"
+      summary: "Fuzzers, analizadores y verificaciones con IA hechos para tu sistema, con resultados que llegan junto a todo lo que ya sabemos de él."
+      title: "Cuando ninguna herramienta lo ve, construimos una que sí."
+      lead:
+        - "Construimos los fuzzers, analizadores e instrumentación necesarios para investigar tu sistema."
+        - "Lo que encuentran las herramientas se reporta por la API de LESIS y llega junto a tu código, tus activos y tu telemetría, así que un crash de un fuzzer o una coincidencia de un analizador se correlaciona con el resto del programa en lugar de quedar aislado en su propia consola."
+      facts:
+        - value: "Fuzzers"
+          text: "Harnesses para tus formatos, protocolos e interfaces, que alcanzan rutas de código que las pruebas comunes nunca tocan."
+        - value: "Analizadores"
+          text: "Análisis estático escrito para tu stack, tus frameworks y los errores que tu base de código suele repetir."
+        - value: "Medido"
+          text: "Cada verificación basada en IA probada contra los casos que debe detectar antes de que tu equipo dependa de ella."
+        - value: "Correlacionado"
+          text: "Resultados reportados a la plataforma y vinculados a los activos y repositorios que afectan."
+      work:
+        display: "Algunas fallas solo aparecen ante una herramienta hecha para encontrarlas."
+        text:
+          - >-
+            Desarrollamos herramientas para formatos, interfaces y comportamientos específicos, desde harnesses de prueba hasta análisis a la medida. El alcance define qué debe examinar la herramienta y cómo la usará tu equipo, ya sea en una investigación puntual o en pruebas que corren en cada build.
+          - >-
+            Parte de ese trabajo corre sobre modelos de lenguaje, donde funcionan mejor que una regla fija: revisar cambios en busca de comportamiento relevante para la seguridad antes del merge, clasificar la salida de los analizadores contrastándola con el código al que apunta, o probar tus propias funciones basadas en modelos contra prompt injection y exposición de datos. Cada una se prueba contra los casos que debe detectar antes de que tu equipo dependa de ella.
+      pillars:
+        sources:
+          title: "La salida de la herramienta, con contexto."
+          text: "Los resultados llegan por la API documentada de LESIS y se convierten en hallazgos con evidencia, severidad y plazo, vinculados a los activos y repositorios que afectan, junto a lo que la revisión de código, la investigación y tu telemetría ya dicen de ellos."
+          points: ["Resultados reportados por la API de LESIS", "Vinculados a activos y repositorios", "Clasificados, con responsable y verificados de nuevo como cualquier hallazgo"]
+        engineers:
+          title: "Quienes la construyeron, cerca."
+          text: "Los ingenieros detrás de cada herramienta siguen disponibles: para ajustarla cuando tu sistema cambia, explicar un resultado o extenderla a un nuevo componente. Un asesor dedicado de LESIS sigue lo que cubre cada herramienta."
+          points: ["Ajustes a medida que el sistema evoluciona", "Ayuda para leer lo que reporta la herramienta", "Extensiones definidas con tu equipo"]
+        ai:
+          title: "Donde una regla fija no alcanza."
+          text: "Algunas verificaciones corren sobre modelos de lenguaje, con las mismas reglas que la plataforma: secretos enmascarados antes de que el código llegue a un modelo, acceso de solo lectura a tus repositorios y la opción de ejecutar el modelo en tu propia infraestructura."
+          points: ["Revisión de seguridad de los cambios antes del merge", "Clasificación de la salida de analizadores contra el código", "Pruebas de prompt injection y exposición de datos"]
+      steps_title: "De una pregunta que ninguna herramienta responde <br>a una herramienta que tu equipo ejecuta."
+      steps:
+        - title: "Problema"
+          text: "Partimos de lo que hay que examinar, un formato, una interfaz o un comportamiento, y de cómo tu equipo usará el resultado."
+        - title: "Construcción"
+          text: "Escribimos el harness, el analizador o la instrumentación, y lo ejecutamos contra tu sistema mientras lo construimos."
+        - title: "Medición"
+          text: "Cada herramienta se prueba contra los casos que debe detectar, incluidos bugs conocidos que debería volver a encontrar."
+        - title: "Operación"
+          text: "La herramienta corre en tu pipeline o bajo demanda, sus resultados llegan a la plataforma y la mantenemos ajustada a medida que el sistema cambia."
+      closing:
+        title: ["Ve más allá", "de las herramientas", "que se pueden comprar."]
+        text: "Cuéntanos qué necesitas examinar y dónde no llegan las herramientas actuales. Te diremos qué construiríamos."
+
+    incident_investigations:
+      name: "Investigación de incidentes"
+      path: "/incident-investigations/"
+      summary: "Nos sumamos al equipo que gestiona el incidente para demostrar cómo empezó la intrusión, cruzando logs, trazas, despliegues y código."
+      title: "Cómo entraron. Demostrado, no supuesto."
+      lead:
+        - "No dirigimos la respuesta. Nos sumamos al equipo que la dirige para una pregunta: cómo empezó la intrusión, con pruebas y no con supuestos."
+        - "Cruzamos tus logs y trazas, el historial de qué se desplegó y cuándo, el grafo de activos y el código fuente en un solo lugar. Una solicitud sospechosa se rastrea hasta la línea de código que la hizo posible, y la línea de tiempo muestra desde cuándo estaba abierta la puerta."
+      facts:
+        - value: "Cruzado"
+          text: "Logs, trazas, despliegues y código leídos juntos, no una consola a la vez."
+        - value: "Rastreado"
+          text: "Desde una solicitud o línea de log sospechosa hasta el código que hizo posible la intrusión."
+        - value: "Demostrado"
+          text: "La ruta se reproduce, no se deduce, así que la conclusión se sostiene cuando alguien la cuestiona."
+        - value: "Honesto"
+          text: "Cuando no hay nada técnico que demostrar, lo decimos antes de que empiece el trabajo."
+      work:
+        display: "No un relato. Un hallazgo."
+        text:
+          - >-
+            La contención, la erradicación y la comunicación corresponden al equipo que ya gestiona el incidente, y no las asumimos. Rastreamos la evidencia hasta la falla específica que hizo posible la intrusión. Con la telemetría, el historial de despliegues y el código conectados, esa búsqueda avanza rápido: vemos qué solicitudes llegaron a un componente, qué versión estaba en producción en ese momento y qué ruta de código recorrieron, y los vacíos en los datos quedan registrados como vacíos, no rellenados con conjeturas.
+          - >-
+            El resultado es una puerta de entrada con evidencia, severidad, plazo y nueva verificación, vinculada a los sistemas afectados y a la línea de tiempo de la investigación. Después, la IA comprueba si la misma falla expone algo que este incidente no tocó. Cuando la puerta de entrada ya se conoce, o no se explotó nada técnico, no hay nada que demostrar, y lo decimos antes de que empiece el trabajo.
+      pillars:
+        sources:
+          title: "Cada rastro de la intrusión, en un solo lugar."
+          text: "Logs y spans de Datadog o New Relic, eventos de despliegue verificados, los repositorios de los servicios afectados y el grafo de activos, unidos a la propia línea de tiempo de la investigación, sus adjuntos y las personas involucradas."
+          points: ["Logs, spans e historial de despliegues", "Código fuente de los servicios afectados", "Línea de tiempo y evidencia de la investigación"]
+        engineers:
+          title: "Ingenieros junto a quienes responden."
+          text: "Nuestros ingenieros se suman al equipo que ya gestiona el incidente sin asumir la contención ni la comunicación. Siguen la evidencia por todas las fuentes, reproducen la ruta y se quedan hasta que la falla se corrige y se verifica de nuevo."
+          points: ["Trabaja junto a tu equipo de respuesta", "Reproduce la ruta antes de concluir", "Acompaña la corrección hasta la nueva verificación"]
+        ai:
+          title: "Del síntoma al código, rápido."
+          text: "Describe la sospecha con la solicitud, los logs o la URL, y la IA busca en el código al que apuntan esos detalles, verificando cada pista con las mismas comprobaciones que un análisis profundo. Luego correlaciona la puerta de entrada con tus otros hallazgos en rutas de ataque. Un analista confirma cada paso."
+          points: ["Búsqueda desde una solicitud o un log hasta el código", "Ventanas de telemetría verificadas, vacíos registrados", "Rutas de ataque desde la puerta de entrada"]
+      steps_title: "De la primera evidencia <br>a una puerta cerrada."
+      steps:
+        - title: "Evaluación"
+          text: "Antes de empezar, revisamos lo que ya se sabe y te decimos si hay una puerta de entrada técnica que demostrar."
+        - title: "Conexión"
+          text: "Conectamos telemetría, despliegues y código en solo lectura, limitados a los sistemas y a la ventana de tiempo involucrados."
+        - title: "Rastreo y reproducción"
+          text: "Rastreamos la evidencia hasta la falla específica y la demostramos reproduciendo la ruta."
+        - title: "Cierre"
+          text: "La puerta de entrada se registra como un hallazgo con severidad y plazo, la corrige tu equipo y la verifica el nuestro."
+      closing:
+        title: ["Descubre cómo empezó.", "Asegúrate de que", "termine ahí."]
+        text: "Cuéntanos qué pasó y qué sabes ya. Te diremos, antes de que empiece el trabajo, si hay algo que demostrar."
+
+    due_diligence:
+      name: "Due diligence"
+      path: "/due-diligence/"
+      summary: "Evaluamos una empresa, base de código o producto antes de que te comprometas, combinando código, infraestructura y evidencia del proveedor en los plazos de la operación."
+      title: "Conoce lo que compras antes de que sea tuyo."
+      lead:
+        - "Evaluamos lo que trae una operación, una empresa, una base de código o un producto que vas a adoptar, en los plazos que la operación permite."
+        - "Todo el acceso que concede la operación, los repositorios del objetivo, su infraestructura, sus respuestas a un cuestionario de seguridad y los documentos que comparte, se combina en un solo lugar. La IA lee primero el código más expuesto, así que el panorama es útil desde los primeros días y no solo al final."
+      facts:
+        - value: "Rápido"
+          text: "Primero las partes más expuestas del código, luego el resto según lo permitan el tiempo y el acceso."
+        - value: "Combinado"
+          text: "Código, infraestructura, respuestas al cuestionario y documentos evaluados en conjunto."
+        - value: "Neutral"
+          text: "Ninguna relación con el proveedor de un producto que estás evaluando."
+        - value: "Duradero"
+          text: "Los hallazgos pasan a quien sea dueño del sistema después del cierre."
+      work:
+        display: "Un plazo, acceso limitado y una decisión que no puede esperar."
+        text:
+          - >-
+            La decisión de adquirir, invertir o adoptar algo se toma con un plazo y, por lo general, con menos acceso que en un proyecto común. Trabajamos dentro de ambos límites. Antes del cierre establecemos la postura de seguridad de lo que se compra hasta la profundidad que permite el acceso disponible, y separamos lo que solo está desordenado de lo que saldrá caro más adelante.
+          - >-
+            Después del cierre, los mismos ingenieros examinan los sistemas adquiridos con acceso completo y dicen qué hay que resolver antes de conectarlos a los tuyos. El mismo trabajo aplica cuando evalúas un producto y no una empresa: lo evaluamos en tu nombre, sin ninguna relación con el proveedor.
+      pillars:
+        sources:
+          title: "Todo lo que la operación deja ver."
+          text: "Los repositorios del objetivo, en solo lectura; sus activos y cómo se conectan; sus respuestas y evidencia en una evaluación de proveedor; y los certificados e informes que comparte. Cada fuente completa lo que las demás no muestran."
+          points: ["Repositorios en solo lectura", "Cuestionario y evidencia del proveedor", "El objetivo como organización propia en LESIS"]
+        engineers:
+          title: "Hallazgos traducidos a la decisión."
+          text: "Nuestros ingenieros deciden dónde mirar a medida que llega la evidencia, en lugar de seguir un cuestionario fijo, y un asesor dedicado de LESIS traduce lo que encuentran a lo que importa para la operación: qué está desordenado, qué saldrá caro y qué hay que corregir antes de la integración."
+          points: ["Presentaciones al equipo de la operación", "Lo desordenado, separado de lo costoso", "Qué corregir antes de la integración"]
+        ai:
+          title: "Toda la base de código, en los plazos de la operación."
+          text: "La IA mapea cada aplicación y empieza por la quinta parte más expuesta del código, para cubrir pronto lo más riesgoso, y luego recorre el resto. Solo se reporta lo que confirma una segunda revisión, y los secretos se evalúan sin que la IA vea su valor."
+          points: ["Primero el código más expuesto", "Hallazgos verificados antes de reportarse", "El modelo puede correr en tu propia infraestructura"]
+      steps_title: "Del data room <br>al día en que se integran los sistemas."
+      steps:
+        - title: "Acceso"
+          text: "Acordamos qué podemos ver antes del cierre y planificamos el trabajo según el plazo de la operación."
+        - title: "Evaluación"
+          text: "Ingenieros e IA examinan el código, la infraestructura y la evidencia del proveedor hasta la profundidad que permite el acceso."
+        - title: "Decisión"
+          text: "Los hallazgos se ordenan según lo que significan para la operación, y tu asesor los presenta al equipo que la lleva."
+        - title: "Integración"
+          text: "Después del cierre, examinamos los sistemas adquiridos con acceso completo y decimos qué hay que resolver antes de la integración."
+      closing:
+        title: ["Ponle precio al riesgo", "antes de", "firmar."]
+        text: "Cuéntanos qué estás evaluando y cuándo vence la decisión. Te diremos qué se puede evaluar en ese tiempo."
+
+    consultancy:
+      name: "Consultoría"
+      path: "/consultancy/"
+      summary: "Asesoría en arquitectura, límites de confianza y migraciones, basada en tu código, tus hallazgos y en cómo se conectan realmente tus sistemas."
+      title: "Asesoría basada en cómo funcionan realmente tus sistemas."
+      lead:
+        - "Asesoramos en las decisiones que conviene acertar temprano: cómo se estructura un sistema, dónde caen sus límites de confianza y qué controles exige cada límite."
+        - "La asesoría no parte de un cuestionario. Leemos tu código, el grafo de activos, los hallazgos abiertos y las causas raíz detrás de ellos, para que la recomendación ataque el patrón que tus sistemas realmente repiten."
+      facts:
+        - value: "Real"
+          text: "Recomendaciones basadas en tu código, inventario y hallazgos, no en un framework genérico."
+        - value: "Temprano"
+          text: "Asesoría antes de construir un control, mientras cambiarlo todavía cuesta una conversación."
+        - value: "Registrado"
+          text: "Decisiones guardadas en LESIS Knowledge, vinculadas a los activos y repositorios que rigen."
+        - value: "Verificado"
+          text: "Una evaluación posterior del mismo sistema puede comprobar que el diseño se mantuvo."
+      work:
+        display: "El mismo rigor para una propuesta que para un producto terminado."
+        text:
+          - >-
+            Trabajamos junto a tus ingenieros en un sistema nuevo, un control, una migración o la propuesta de un proveedor. Como tus repositorios, el inventario y el historial de hallazgos están conectados, vemos qué fallas vuelven una y otra vez y qué componente compartido las causa, y dirigimos la asesoría ahí.
+          - >-
+            El trabajo se extiende a las preguntas que siguen: revisar un diseño a medida que evoluciona, asesorar sobre un control antes de construirlo o acompañar a un equipo durante una migración. Cada decisión queda registrada junto a los sistemas que rige, donde una evaluación posterior puede verificar que el diseño se mantuvo.
+      pillars:
+        sources:
+          title: "Tu historial, no una plantilla."
+          text: "Código fuente, el grafo de activos, hallazgos abiertos y cerrados, análisis de causa raíz y las políticas y modelos de amenazas en LESIS Knowledge. La asesoría parte de lo que hacen tus sistemas y de lo que ya salió mal."
+          points: ["Código y grafo de activos", "Hallazgos y sus causas raíz", "Políticas y modelos de amenazas"]
+        engineers:
+          title: "Un ingeniero, toda la historia."
+          text: "Un asesor dedicado de LESIS te acompaña desde la primera pregunta hasta la migración, con libertad para buscar la respuesta en cualquier parte de tus datos, y está disponible desde la plataforma sin abrir un proyecto nuevo para cada pregunta."
+          points: ["Un ingeniero dedicado a tu organización", "Correo o llamada agendada desde la app", "Contexto que pasa de una pregunta a la siguiente"]
+        ai:
+          title: "Patrones que no verías a mano."
+          text: "La IA agrupa los hallazgos por el componente o control compartido que hay detrás y lee cada cambio de código cuando el diseño se vuelve real, así que las decisiones sistémicas salen a la luz y las nuevas fallas llegan como hallazgos, no como sorpresas."
+          points: ["Causas raíz entre hallazgos", "Revisión de código con IA en cada cambio", "Correcciones comprobadas contra el código actual"]
+      steps_title: "De la pregunta <br>a una decisión que tu equipo puede implementar."
+      steps:
+        - title: "Pregunta"
+          text: "Partimos de la decisión que tienes delante: un sistema nuevo, un control, una migración o la propuesta de un proveedor."
+        - title: "Lectura"
+          text: "Leemos el código, el inventario y los hallazgos que toca, y mapeamos límites de confianza y flujos de datos."
+        - title: "Decisión"
+          text: "Recomendamos, explicamos las ventajas y desventajas y registramos la decisión, vinculada a lo que rige."
+        - title: "Seguimiento"
+          text: "Tu asesor sigue para las preguntas que vienen, y una evaluación posterior puede verificar que el diseño se mantuvo."
+      closing:
+        title: ["Decídelo ahora,", "mientras todavía", "es barato cambiarlo."]
+        text: "Cuéntanos qué decisión tienes delante. Te diremos cómo la abordaríamos y quién de nuestro equipo trabajaría en ella."
+
+    managed_program:
+      name: "Programa gestionado"
+      path: "/managed-program/"
+      summary: "LESIS opera tu programa de seguridad junto a tu equipo, con todas las fuentes conectadas y el trabajo hecho de forma continua."
+      title: "Tu programa de seguridad, operado de forma continua y con todas las fuentes conectadas."
+      lead:
+        - "LESIS opera tu programa de seguridad en la plataforma, junto a tu equipo, de forma continua y no en proyectos puntuales."
+        - "Código, telemetría, tickets, reportes de divulgación, proveedores e inventario se conectan una vez y desde entonces se leen juntos. Los ingenieros de LESIS hacen el trabajo, la IA hace la lectura y lo que llega a tu equipo es una decisión o una corrección, no una lista de pendientes."
+      facts:
+        - value: "Conectado"
+          text: "Código, telemetría, Jira, reportes de divulgación y proveedores en el mismo registro."
+        - value: "Continuo"
+          text: "Hallazgos, reportes e inventario atendidos a medida que llegan, no acumulados hasta la próxima revisión."
+        - value: "Cerrado"
+          text: "Hallazgos clasificados, con seguimiento ante sus responsables, verificados de nuevo y cerrados."
+        - value: "Comparado"
+          text: "Tu postura comparada con la de otras organizaciones en LESIS, sin nombrar a ninguna."
+      work:
+        display: "Una operación continua, no un proyecto."
+        text:
+          - >-
+            Operamos lo que cubre la plataforma: los hallazgos y sus plazos, el canal de divulgación por el que reportan investigadores externos, las evaluaciones de proveedores, el inventario, los runbooks y las políticas, y los informes para la dirección. Como todas las fuentes están conectadas, un reporte nuevo se contrasta con el código y la telemetría el mismo día en que llega, y nada espera al próximo proyecto para que alguien lo mire.
+          - >-
+            No necesitas sumar personal. Los hallazgos llegan a tus ingenieros en Jira, donde ya trabajan, con el estado sincronizado en ambos sentidos, y ellos solo intervienen cuando una corrección los necesita. Lo que aprenden queda en el registro, así que la próxima decisión parte de ahí.
+      pillars:
+        sources:
+          title: "Todo tu programa, conectado."
+          text: "Repositorios, telemetría de Datadog o New Relic, Jira, la página pública de divulgación, evaluaciones de proveedores, el inventario de activos y LESIS Knowledge, con la postura enviada a tu propio Grafana si es ahí donde la dirección la sigue."
+          points: ["Código, telemetría y Jira sincronizados", "Recepción de reportes y evaluación de proveedores", "Postura en LESIS o en tu Grafana"]
+        engineers:
+          title: "Ingenieros que lo operan."
+          text: "Un asesor dedicado de LESIS dirige el programa contigo: define prioridades, da seguimiento a lo atrasado y suma a nuestros investigadores para una evaluación más profunda o una investigación cuando la evidencia lo pide."
+          points: ["Prioridades definidas con tu equipo", "Seguimiento de hallazgos atrasados con sus responsables", "Evaluaciones más profundas cuando un sistema lo exige"]
+        ai:
+          title: "Lo lee todo, no decide nada."
+          text: "La IA revisa el código a medida que cambia, contrasta hallazgos con la telemetría, los correlaciona en rutas de ataque y causas raíz y verifica de nuevo las correcciones de código automáticamente. Los analistas de LESIS confirman o descartan cada propuesta, así que tu equipo solo ve lo que se sostiene."
+          points: ["Revisión de código con IA en cada cambio", "Rutas de ataque y causas raíz", "Nuevas verificaciones automáticas para hallazgos de código"]
+      steps_title: "Del onboarding <br>a un programa que funciona todos los días."
+      steps:
+        - title: "Conexión"
+          text: "Conectamos tus repositorios, la telemetría y Jira en solo lectura, registramos tus activos y definimos plazos por severidad con tu equipo."
+        - title: "Triaje"
+          text: "Los hallazgos existentes y los reportes de divulgación pasan por triaje, los duplicados se cierran y cada uno se asigna a su responsable."
+        - title: "Operación"
+          text: "Todos los días: seguimiento y nueva verificación de hallazgos, proveedores evaluados, inventario, runbooks y políticas al día."
+        - title: "Informe"
+          text: "Postura, tiempo de corrección y benchmark reportados a la dirección, con las próximas prioridades acordadas con tu equipo."
+      closing:
+        title: ["Deja de reconstruir", "lo que ya", "se sabe."]
+        text: "Cuéntanos cómo funciona hoy tu programa y qué herramientas guardan sus datos. Te mostraremos cómo se ve con LESIS operándolo junto a tu equipo."
 
 # --- Press kit ------------------------------------------------------------------
 press:
