@@ -51,6 +51,7 @@ footer:
   about: "Sobre LESIS"
   partnership: "Alianzas"
   press: "Kit de prensa"
+  careers: "Empleos"
   trainings: "Capacitaciones"
   client_login: "Acceso de clientes"
   contact: "Contacto"
@@ -1018,6 +1019,34 @@ press:
   media:
     title: "Prensa, patrocinios o alianzas."
     text: "Escribe al equipo para entrevistas, oradores, material para eventos o el logo en otro formato."
+
+# --- Empleos --------------------------------------------------------------------
+careers:
+  eyebrow: "Empleos"
+  title: "Trabaja en la seguridad de sistemas que importan."
+  lead:
+    - "Los ingenieros de LESIS encuentran vulnerabilidades, investigan incidentes y construyen la plataforma que mantiene cada hallazgo registrado, para organizaciones en toda América Latina y más allá."
+    - "Contratamos personas que leen el código, verifican antes de afirmar y documentan lo que aprenden."
+  positions_link: "Vacantes abiertas"
+  positions:
+    title: "Vacantes abiertas"
+    intro: "Selecciona una vacante para leer la descripción completa y postularte."
+    empty: "No hay vacantes abiertas en este momento. Aun así puedes enviarnos una postulación espontánea."
+  view: "Ver vacante"
+  back: "Todas las vacantes"
+  team: "Equipo"
+  location: "Ubicación"
+  employment: "Tipo"
+  apply: "Postularme a esta vacante"
+  apply_subject: "Postulación: {title}"
+  apply_band:
+    title: "¿Crees que este puesto es para ti?"
+    text: "Envía tu CV y unas líneas sobre trabajos de los que te sientas orgulloso: investigaciones, herramientas, write-ups o código."
+  open:
+    title: "¿Ninguna vacante encaja contigo?"
+    text: "Envía una postulación espontánea. Leemos todas y respondemos cuando se abre un puesto compatible."
+    button: "Enviar postulación espontánea"
+  open_subject: "Postulación espontánea"
 
 # --- Privacy policy and terms of use -------------------------------------------
 legal_updated: "Última actualización: {date}."

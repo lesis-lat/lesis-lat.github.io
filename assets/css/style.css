@@ -2211,6 +2211,114 @@
 
   .legal-content a { color: inherit; text-underline-offset: 3px; }
 
+  /* Careers: the list of open positions and each position's page. */
+  .jobs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .jobs li { border-top: 1px solid var(--rule); }
+
+  .jobs a {
+    display: grid;
+    grid-template-columns: minmax(0, 14rem) minmax(0, 1fr) auto;
+    grid-template-areas: "meta title more" "meta text more";
+    column-gap: 2.5rem;
+    row-gap: .5rem;
+    align-items: baseline;
+    padding: 1.75rem 0;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .jobs .job-meta {
+    grid-area: meta;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.75rem, 11px);
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .jobs h3 {
+    grid-area: title;
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 300;
+    line-height: 1.3;
+  }
+
+  .jobs p {
+    grid-area: text;
+    margin: 0;
+    font-weight: 300;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+
+  .jobs .job-more {
+    grid-area: more;
+    font-size: .95rem;
+    white-space: nowrap;
+  }
+
+  .jobs a:hover h3,
+  .jobs a:hover .job-more {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .jobs a:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .job-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.5rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .job-facts dt {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: max(0.72rem, 11px);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .job-facts dd { margin: .25rem 0 0; }
+
+  .job-description h3 {
+    margin: 2rem 0 .5rem;
+    font-size: 1.1rem;
+    font-weight: 400;
+  }
+
+  .job-description ul,
+  .job-description ol {
+    margin: 0 0 1.25rem;
+    padding-left: 1.25rem;
+  }
+
+  .job-description li {
+    margin-bottom: .5rem;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 760px) {
+    .jobs a {
+      grid-template-columns: 1fr;
+      grid-template-areas: "meta" "title" "text" "more";
+    }
+  }
+
   @media (max-width: 1080px) {
     .site-nav { gap: 1.25rem; }
     .site-nav a { font-size: max(0.78rem, 11px); }

@@ -49,6 +49,7 @@ footer:
   about: "Sobre a LESIS"
   partnership: "Parcerias"
   press: "Kit de imprensa"
+  careers: "Carreiras"
   trainings: "Treinamentos"
   client_login: "Acesso de clientes"
   contact: "Contato"
@@ -1016,6 +1017,34 @@ press:
   media:
     title: "Imprensa, patrocínio ou parcerias."
     text: "Escreva para a equipe para entrevistas, palestrantes, material para eventos ou o logo em outro formato."
+
+# --- Carreiras ------------------------------------------------------------------
+careers:
+  eyebrow: "Carreiras"
+  title: "Trabalhe na segurança de sistemas que importam."
+  lead:
+    - "Os engenheiros da LESIS encontram vulnerabilidades, investigam incidentes e constroem a plataforma que mantém cada achado registrado, para organizações em toda a América Latina e além."
+    - "Contratamos pessoas que leem o código, verificam antes de afirmar e registram o que aprendem."
+  positions_link: "Vagas abertas"
+  positions:
+    title: "Vagas abertas"
+    intro: "Selecione uma vaga para ler a descrição completa e se candidatar."
+    empty: "Não há vagas abertas no momento. Você ainda pode nos enviar uma candidatura espontânea."
+  view: "Ver vaga"
+  back: "Todas as vagas"
+  team: "Equipe"
+  location: "Local"
+  employment: "Tipo"
+  apply: "Candidatar-se a esta vaga"
+  apply_subject: "Candidatura: {title}"
+  apply_band:
+    title: "Acha que esta vaga é sua?"
+    text: "Envie seu currículo e algumas linhas sobre trabalhos de que você se orgulha: pesquisas, ferramentas, write-ups ou código."
+  open:
+    title: "Nenhuma vaga combina com você?"
+    text: "Envie uma candidatura espontânea. Lemos todas e respondemos quando abrir uma vaga compatível."
+    button: "Enviar candidatura espontânea"
+  open_subject: "Candidatura espontânea"
 
 # --- Privacy policy and terms of use -------------------------------------------
 legal_updated: "Última atualização: {date}."

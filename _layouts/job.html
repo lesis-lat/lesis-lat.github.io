@@ -1,0 +1,55 @@
+---
+layout: landing
+---
+{%- comment -%}
+  One job opening. The page's front matter holds the listing fields (see
+  careers/_example.md); its body is the full description, in Markdown.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign c = t.careers -%}
+{%- capture careers_url %}{% include localized-url.html path="/careers/" %}{% endcapture -%}
+{%- if page.apply_url -%}
+  {%- assign apply_href = page.apply_url -%}
+{%- else -%}
+  {%- assign apply_subject = c.apply_subject | replace: "{title}", page.job_title | uri_escape -%}
+  {%- assign apply_href = "mailto:" | append: site.careers_email | append: "?subject=" | append: apply_subject -%}
+{%- endif -%}
+<section class="page-head" data-chrome="light" aria-labelledby="job-title">
+  <div class="wrap">
+    <p class="eyebrow reveal"><a class="text-link" href="{{ careers_url }}">&larr; {{ c.back }}</a></p>
+    <div class="page-head-grid">
+      <h1 id="job-title" class="page-title reveal">{{ page.job_title | escape }}</h1>
+      <div class="reveal" style="--i:1">
+        <dl class="job-facts">
+          <div><dt>{{ c.team }}</dt><dd>{{ page.team | escape }}</dd></div>
+          <div><dt>{{ c.location }}</dt><dd>{{ page.location | escape }}</dd></div>
+          <div><dt>{{ c.employment }}</dt><dd>{{ page.employment | escape }}</dd></div>
+        </dl>
+        {%- if page.summary %}
+        <p class="page-lead">{{ page.summary | escape }}</p>
+        {%- endif %}
+        <div class="hero-actions">
+          <a class="button button-dark" href="{{ apply_href }}"{% if page.apply_url %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ c.apply }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section legal-content job-description" data-chrome="light">
+  <div class="wrap legal-wrap">
+    {{ content }}
+  </div>
+</section>
+
+<section class="cta-band" id="apply" data-chrome="dark" aria-labelledby="apply-title">
+  <div class="wrap cta-band-row reveal">
+    <div>
+      <h2 id="apply-title">{{ c.apply_band.title }}</h2>
+      <p>{{ c.apply_band.text }}</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-light" href="{{ apply_href }}"{% if page.apply_url %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ c.apply }}</a>
+    </div>
+  </div>
+</section>

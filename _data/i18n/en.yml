@@ -53,6 +53,7 @@ footer:
   about: "About LESIS"
   partnership: "Partnership"
   press: "Press kit"
+  careers: "Careers"
   trainings: "Trainings"
   client_login: "Client login"
   contact: "Contact"
@@ -1021,6 +1022,36 @@ press:
   media:
     title: "Press, sponsorship or partnership inquiries."
     text: "Write to the team for interviews, speakers, event material or the logo in another format."
+
+# --- Careers --------------------------------------------------------------------
+# Job pages live in careers/<slug>.md (pt/careers/, es/careers/ for the
+# translations); see careers/_example.md. {title} is the position.
+careers:
+  eyebrow: "Careers"
+  title: "Work on the security of systems that matter."
+  lead:
+    - "LESIS engineers find vulnerabilities, investigate incidents and build the platform that keeps every finding on record, for organizations across Latin America and beyond."
+    - "We hire people who read the code, verify before they claim, and write down what they learn."
+  positions_link: "Open positions"
+  positions:
+    title: "Open positions"
+    intro: "Select a position to read the full description and apply."
+    empty: "There are no open positions right now. You can still send us an open application."
+  view: "View position"
+  back: "All positions"
+  team: "Team"
+  location: "Location"
+  employment: "Type"
+  apply: "Apply for this position"
+  apply_subject: "Application: {title}"
+  apply_band:
+    title: "Think this role is yours?"
+    text: "Send your CV and a few lines about work you are proud of: research, tools, write-ups or code."
+  open:
+    title: "No position that fits?"
+    text: "Send an open application. We read every one and write back when a role opens that matches."
+    button: "Send an open application"
+  open_subject: "Open application"
 
 # --- Privacy policy and terms of use -------------------------------------------
 # sections: one heading and its paragraphs each.

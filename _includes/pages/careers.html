@@ -1,0 +1,64 @@
+{%- comment -%}
+  Careers index, shared by every language. Lists every page with layout "job"
+  in the page's language, by their "order" field; each links to its own page.
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign c = t.careers -%}
+{%- assign jobs = site.pages | where: "layout", "job" | where: "lang", page.lang | sort: "order" -%}
+{%- assign apply_subject = c.open_subject | uri_escape -%}
+<section class="page-head" data-chrome="light" aria-labelledby="careers-title">
+  <div class="wrap">
+    <p class="eyebrow reveal">{{ c.eyebrow }}</p>
+    <div class="page-head-grid">
+      <h1 id="careers-title" class="page-title reveal">{{ c.title }}</h1>
+      <div class="reveal" style="--i:1">
+        {%- for paragraph in c.lead %}
+        <p class="page-lead">{{ paragraph }}</p>
+        {%- endfor %}
+        <div class="hero-actions">
+          <a class="button button-dark" href="#positions">{{ c.positions_link }}</a>
+          <a class="button button-outline-dark" href="mailto:{{ site.careers_email }}?subject={{ apply_subject }}">{{ site.careers_email }}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="positions" data-chrome="light" aria-labelledby="positions-title">
+  <div class="wrap">
+    <div class="section-heading">
+      <h2 id="positions-title" class="eyebrow reveal">{{ c.positions.title }}</h2>
+      <p class="section-intro reveal">{{ c.positions.intro }}</p>
+    </div>
+    {%- if jobs.size > 0 %}
+    <ul class="jobs">
+      {%- for job in jobs %}
+      <li class="reveal" style="--i:{{ forloop.index0 | modulo: 3 }}">
+        <a href="{{ job.url | relative_url }}">
+          <span class="job-meta">{{ job.team | escape }} &middot; {{ job.location | escape }} &middot; {{ job.employment | escape }}</span>
+          <h3>{{ job.job_title | escape }}</h3>
+          {%- if job.summary %}
+          <p>{{ job.summary | escape }}</p>
+          {%- endif %}
+          <span class="job-more">{{ c.view }} <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- else %}
+    <p class="section-intro reveal">{{ c.positions.empty }}</p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="cta-band" id="open-application" data-chrome="dark" aria-labelledby="open-application-title">
+  <div class="wrap cta-band-row reveal">
+    <div>
+      <h2 id="open-application-title">{{ c.open.title }}</h2>
+      <p>{{ c.open.text }}</p>
+    </div>
+    <div class="hero-actions">
+      <a class="button button-light" href="mailto:{{ site.careers_email }}?subject={{ apply_subject }}">{{ c.open.button }}</a>
+    </div>
+  </div>
+</section>
