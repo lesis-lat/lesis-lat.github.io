@@ -2278,11 +2278,23 @@
 
   .page-head-grid.page-head-stack {
     grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
     gap: 2.5rem;
-    align-items: start;
+    text-align: center;
   }
 
   .job-head-body { max-width: 44rem; }
+
+  .job-head-body .job-facts,
+  .job-head-body .hero-actions { justify-content: center; }
+
+  body.landing .job-head-body .page-lead {
+    max-width: 40rem;
+    margin-inline: auto;
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
 
   .job-facts {
     display: flex;
