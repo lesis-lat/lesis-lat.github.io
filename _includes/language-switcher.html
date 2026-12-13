@@ -14,8 +14,7 @@
   {%- else -%}
     {%- assign ls_parent = base_path | split: "/" | pop | join: "/" | append: "/" -%}
     {%- assign ls_parent_url = ls_lang.prefix | append: ls_parent -%}
-    {%- assign ls_parent_page = site.pages | where: "url", ls_parent_url | first -%}
-    {%- if ls_parent_page -%}
+    {%- if page_urls contains ls_parent_url -%}
       {%- assign ls_href = ls_parent_url -%}
     {%- else -%}
       {%- assign ls_href = ls_lang.prefix | append: "/" -%}
