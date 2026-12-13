@@ -1,9 +1,9 @@
 ---
 layout: job
-title: "Forward Deployed Engineer | LESIS"
+title: "Member of Technical Staff, Security | LESIS"
 description: "Work at the frontier of cybersecurity and applied AI, inside our clients' operations: run the LESIS platform with their teams, guide fixes, tests and architecture, and bring what you learn back to the product. Hybrid, Campinas (SP)."
-permalink: /careers/forward-deployed-engineer/
-job_title: "Forward Deployed Engineer"
+permalink: /careers/member-of-technical-staff-security/
+job_title: "Member of Technical Staff, Security"
 team: "Engineering"
 location: "Hybrid, Campinas (SP)"
 employment: "Full-time"
@@ -13,7 +13,7 @@ order: 1
 
 ## About the role
 
-A Forward Deployed Engineer works in the field, inside the operations of several clients at once, each with its own scope. You lead how their teams use the LESIS platform, become the person they turn to on security questions, and bring what you see back to the people who build the product.
+In this role you work in the field, inside the operations of several clients at once, each with its own scope. You lead how their teams use the LESIS platform, become the person they turn to on security questions, and bring what you see back to the people who build the product.
 
 The role is hybrid: some days of the week are in person in Campinas (SP), with the clients' teams.
 
@@ -23,7 +23,7 @@ LESIS began as an applied security research lab: vulnerability research, reverse
 
 We work with closed models from labs such as Anthropic and OpenAI and with open-weight models such as DeepSeek and GLM, and each client chooses which model handles each task. In the lab, we adapt open-weight models for security, run inference on infrastructure we or our clients control, and build datasets and benchmarks from our research.
 
-Few people get to see up close how AI performs on security outside a lab. As an FDE, you see it every day, on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
+Few people get to see up close how AI performs on security outside a lab. Here, you see it every day, on real systems, with real teams and real deadlines: where it saves hours, where it needs a person to decide, and what it should do next. What you learn in the field shapes how LESIS builds its AI.
 
 ## The product
 
@@ -49,9 +49,9 @@ LESIS is an AI-native cybersecurity platform for the whole security program: vul
 - Clear communication with engineers and managers alike, and comfort being the person in the room clients turn to.
 - Availability to work in person in Campinas (SP) some days of the week.
 
-## Security: we train you
+## How you grow here
 
-You do not need to arrive as a security specialist. A LESIS team supports you while you build that knowledge, on real findings, fixes, tests and architecture reviews, until you can lead them on your own.
+You work side by side with experienced security researchers and engineers, on real problems. We invest in your development so you deepen your knowledge of security and applied AI and grow with LESIS.
 
 ## Nice to have
 

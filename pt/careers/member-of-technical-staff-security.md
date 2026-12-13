@@ -1,9 +1,9 @@
 ---
 layout: job
-title: "Forward Deployed Engineer | LESIS"
+title: "Member of Technical Staff, Security | LESIS"
 description: "Trabalhe na fronteira entre cibersegurança e IA aplicada, dentro da operação dos nossos clientes: conduza o uso da plataforma LESIS com as equipes, oriente correções, testes e arquitetura, e leve o que aprender de volta ao produto. Híbrido, Campinas (SP)."
-permalink: /pt/careers/forward-deployed-engineer/
-job_title: "Forward Deployed Engineer"
+permalink: /pt/careers/member-of-technical-staff-security/
+job_title: "Member of Technical Staff, Security"
 team: "Engenharia"
 location: "Híbrido, Campinas (SP)"
 employment: "Tempo integral"
@@ -13,7 +13,7 @@ order: 1
 
 ## Sobre a vaga
 
-O Forward Deployed Engineer atua em campo, dentro da operação de mais de um cliente, cada um com o seu escopo. Você conduz o uso da plataforma LESIS pelas equipes, se torna a pessoa a quem elas recorrem em assuntos de segurança e leva o que vê de volta a quem constrói o produto.
+Nesta função, você atua em campo, dentro da operação de mais de um cliente, cada um com o seu escopo. Você conduz o uso da plataforma LESIS pelas equipes, se torna a pessoa a quem elas recorrem em assuntos de segurança e leva o que vê de volta a quem constrói o produto.
 
 A atuação é híbrida: alguns dias da semana são presenciais em Campinas (SP), junto às equipes dos clientes.
 
@@ -23,7 +23,7 @@ A LESIS nasceu como laboratório de pesquisa aplicada em segurança: pesquisa de
 
 Trabalhamos com modelos fechados de laboratórios como Anthropic e OpenAI e com modelos de pesos abertos, como DeepSeek e GLM, e cada cliente escolhe qual modelo cuida de cada tarefa. No laboratório, adaptamos modelos de pesos abertos para segurança, rodamos inferência em infraestrutura que nós ou nossos clientes controlamos e construímos datasets e benchmarks a partir da nossa pesquisa.
 
-Pouca gente vê de perto como a IA se comporta em segurança fora de um laboratório. Como FDE, você vê todos os dias, em sistemas reais, com equipes e prazos reais: onde ela economiza horas, onde precisa de uma pessoa para decidir e o que deveria fazer a seguir. O que você aprende em campo define como a LESIS constrói a sua IA.
+Pouca gente vê de perto como a IA se comporta em segurança fora de um laboratório. Aqui, você vê isso todos os dias, em sistemas reais, com equipes e prazos reais: onde ela economiza horas, onde precisa de uma pessoa para decidir e o que deveria fazer a seguir. O que você aprende em campo define como a LESIS constrói a sua IA.
 
 ## O produto
 
@@ -49,9 +49,9 @@ A LESIS é uma plataforma de cibersegurança nativa em IA para o programa de seg
 - Comunicação clara com engenheiros e gestores, e conforto em ser a pessoa a quem os clientes recorrem.
 - Disponibilidade para trabalhar presencialmente em Campinas (SP) alguns dias por semana.
 
-## Segurança: a gente treina você
+## Como você cresce aqui
 
-Você não precisa chegar especialista em segurança. Um time da LESIS dá suporte enquanto você desenvolve esse conhecimento, em achados, correções, testes e revisões de arquitetura reais, até conduzir tudo isso por conta própria.
+Você trabalha lado a lado com pesquisadores e engenheiros de segurança experientes, em problemas reais. Investimos no seu desenvolvimento para que você aprofunde o seu conhecimento em segurança e em IA aplicada e cresça junto com a LESIS.
 
 ## Diferenciais
 
