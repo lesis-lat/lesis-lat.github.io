@@ -1024,7 +1024,7 @@ press:
     text: "Write to the team for interviews, speakers, event material or the logo in another format."
 
 # --- Careers --------------------------------------------------------------------
-# Job pages live in careers/<slug>.md (pt/careers/, es/careers/ for the
+# Job pages live in careers/<id>.md (pt/careers/, es/careers/ for the
 # translations); see careers/_example.md. {title} is the position.
 careers:
   eyebrow: "Careers"
