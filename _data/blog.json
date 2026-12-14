@@ -1,5 +1,53 @@
 [
   {
+    "title": "Enfoques canónicos: lo que aprendí en Nubank sobre resolver un problema una sola vez",
+    "lang": "es",
+    "url": "https://blog.lesis.lat/blog/enfoques-canonicos/",
+    "date": "2026-11-03",
+    "topic": "Investigación",
+    "summary": "Un relato personal sobre el principio de enfoques canónicos, que viví de cerca en Nubank, y sobre por qué reducir la variación no esencial es una de las formas más eficaces de hacer que la seguridad escale."
+  },
+  {
+    "title": "Canonical approaches: what I learned at Nubank about solving a problem once",
+    "lang": "en",
+    "url": "https://blog.lesis.lat/blog/canonical-approaches/",
+    "date": "2026-11-03",
+    "topic": "Research",
+    "summary": "A personal account of the canonical approaches principle, which I experienced first-hand at Nubank, and of why reducing non-essential variation is one of the most effective ways to make security scale."
+  },
+  {
+    "title": "Abordagens canônicas: o que aprendi no Nubank sobre resolver um problema uma vez",
+    "lang": "pt",
+    "url": "https://blog.lesis.lat/blog/abordagens-canonicas/",
+    "date": "2026-11-03",
+    "topic": "Pesquisa",
+    "summary": "Um relato pessoal sobre o princípio de abordagens canônicas, que vivi de perto no Nubank, e sobre por que reduzir a variação não essencial é uma das formas mais eficazes de tornar a segurança escalável."
+  },
+  {
+    "title": "Working the cloud: IP rotation with serverless computing",
+    "lang": "en",
+    "url": "https://blog.lesis.lat/blog/cf-proxy-ip-rotation-with-cloudflare-workers/",
+    "date": "2026-10-11",
+    "topic": "Research",
+    "summary": "How cf-proxy turns Cloudflare Workers into a cheap rotating proxy, with a different source IP on almost every request and a trusted ASN, and the pentests that led to building it."
+  },
+  {
+    "title": "Poniendo la nube a trabajar: rotación de IP con computación serverless",
+    "lang": "es",
+    "url": "https://blog.lesis.lat/blog/cf-proxy-rotacion-de-ip-con-cloudflare-workers/",
+    "date": "2026-10-11",
+    "topic": "Investigación",
+    "summary": "Cómo cf-proxy convierte los Cloudflare Workers en un proxy rotativo barato, con una IP de origen distinta en casi cada petición y un ASN de confianza, y los pentests que llevaron a construirlo."
+  },
+  {
+    "title": "Pondo a nuvem para trabalhar: rotação de IP com computação serverless",
+    "lang": "pt",
+    "url": "https://blog.lesis.lat/blog/cf-proxy-rotacao-de-ip-com-cloudflare-workers/",
+    "date": "2026-10-11",
+    "topic": "Pesquisa",
+    "summary": "Como o cf-proxy transforma os Cloudflare Workers em um proxy rotativo barato, com um IP de origem diferente em quase toda requisição e um ASN confiável, e os pentests que levaram a construí-lo."
+  },
+  {
     "title": "Our first observation of an AI-assisted malicious group targeting small and medium-sized Brazilian fintech companies",
     "lang": "en",
     "url": "https://blog.lesis.lat/blog/our-first-observation-of-an-ai-assisted-malicious-group/",
@@ -20,7 +68,7 @@
     "lang": "pt",
     "url": "https://blog.lesis.lat/blog/nossa-primeira-observa%C3%A7%C3%A3o-de-um-grupo-malicioso-assistido-por-ia/",
     "date": "2026-06-29",
-    "topic": "Estudo de caso",
+    "topic": "Estudo de Caso",
     "summary": "Investigação da LESIS identifica uma campanha maliciosa contra fintechs brasileiras de pequeno e médio porte, com uso de IA para acelerar tooling ofensivo, adaptação de payloads e apoio à exploração de aplicações."
   },
   {
@@ -92,7 +140,7 @@
     "lang": "es",
     "url": "https://blog.lesis.lat/blog/orientaciones-para-ofuscacion-y-enmascaramiento-de-pii/",
     "date": "2026-05-04",
-    "topic": "Guias",
+    "topic": "Guías",
     "summary": "Recomendaciones prácticas para enmascarar tipos comunes de información personal sin exponer fragmentos útiles entre sistemas."
   },
   {
@@ -124,7 +172,7 @@
     "lang": "es",
     "url": "https://blog.lesis.lat/investigacion/2026/04/26/primitivas-y-vulnerabilidades-es.html",
     "date": "2026-04-26",
-    "topic": "Investigacion",
+    "topic": "Investigación",
     "summary": "Cómo pensar en primitivas ayuda a transformar discrepancias entre intención y comportamiento real en análisis de impacto."
   },
   {
@@ -156,7 +204,7 @@
     "lang": "es",
     "url": "https://blog.lesis.lat/investigacion/2026/04/09/vuln-state-machine-es.html",
     "date": "2026-04-09",
-    "topic": "Investigacion",
+    "topic": "Investigación",
     "summary": "En muchas organizaciones, el proceso de gestión de vulnerabilidades sufre un problema recurrente — pero frecuentemente ignorado: la inconsistencia en la definición y el uso de los estados. Es común ver los mismos…"
   },
   {
@@ -172,7 +220,7 @@
     "lang": "es",
     "url": "https://blog.lesis.lat/investigacion/2026/02/08/vulnerability-price-es.html",
     "date": "2026-02-08",
-    "topic": "Investigacion",
+    "topic": "Investigación",
     "summary": "En ciberseguridad, una de las preguntas más relevantes y, al mismo tiempo, más difíciles de responder con precisión es: ¿cuál es el costo financiero de una vulnerabilidad? Aunque existen diversos programas y prácticas…"
   },
   {
@@ -212,7 +260,7 @@
     "lang": "es",
     "url": "https://blog.lesis.lat/guias/2026/01/15/considerations-for-writing-security-reports-es.html",
     "date": "2026-01-15",
-    "topic": "Guias",
+    "topic": "Guías",
     "summary": "Después de días o semanas de trabajo, identificaste fallas relevantes, comprendiste la superficie de ataque del entorno evaluado y reuniste evidencia suficiente para demostrar riesgos reales para el negocio. Desde el…"
   },
   {
