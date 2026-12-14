@@ -194,8 +194,6 @@ module NewsletterSync
   end
 
   def normalize_headings(fragment)
-    # The page layout owns h1. Keep Kit's section/article hierarchy beneath it;
-    # standalone introductory headings before the first section stay at h2.
     inside_section = false
     fragment.css("h1, h2, h3, h4, h5, h6").each do |heading|
       level = heading.name.delete_prefix("h").to_i

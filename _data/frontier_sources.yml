@@ -1,5 +1,3 @@
-# Source links for the frontier model pages (/mythos/, /daybreak/,
-# /frontier-models/). The same in every language.
 mythos:
   - label: "Anthropic · Project Glasswing"
     url: "https://www.anthropic.com/glasswing"

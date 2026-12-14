@@ -1,9 +1,3 @@
-{%- comment -%}
-  Links to the current page in each language. A page with no translation (a
-  newsletter edition) links to its parent page in that language, or to that
-  language's home page. include.variant="menu" renders the header's globe
-  button with the list behind it; otherwise a plain list with include.class.
-{%- endcomment -%}
 {%- capture ls_items -%}
   {%- for code in site.languages -%}
   {%- assign ls_lang = site.data.i18n[code] -%}

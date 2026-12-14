@@ -2211,7 +2211,6 @@
 
   .legal-content a { color: inherit; text-underline-offset: 3px; }
 
-  /* Careers: the list of open positions and each position's page. */
   .jobs {
     margin: 0;
     padding: 0;
@@ -2932,7 +2931,6 @@
     .cta-band .hero-actions .button { width: 100%; justify-content: center; }
   }
 
-  /* Product hero: the headline over a real screen of the platform. */
   .product-hero {
     padding: calc(var(--header-h) + 4.5rem) 0 0;
     background: var(--paper-soft);
@@ -2950,7 +2948,6 @@
     font-size: clamp(2.4rem, 4.3vw, 4.2rem);
   }
 
-  /* The second line of the headline reads as its subtitle. */
   .product-hero .hero-title-sub {
     display: block;
     margin-top: 0.35em;
@@ -2977,7 +2974,6 @@
     padding: 0 3rem 4.5rem;
   }
 
-  /* A screen of the product, framed like the app's own window. */
   .product-frame {
     margin: 0;
     background: var(--surface);
@@ -3018,7 +3014,6 @@
     height: auto;
   }
 
-  /* Recorded walkthroughs: a quiet pause control in the window bar. */
   .product-frame {
     position: relative;
   }
@@ -3049,7 +3044,6 @@
     outline-offset: 1px;
   }
 
-  /* Two bars while playing, a triangle while paused. */
   .video-toggle::before {
     content: "";
     width: 0.62rem;
@@ -3069,7 +3063,6 @@
     border-right: 0;
   }
 
-  /* Product tour: one row per capability, text beside its screen. */
   .tour-list {
     margin: 0;
     padding: 0;
@@ -3159,8 +3152,6 @@
     .feature-shot { max-height: 22rem; }
   }
 
-  /* Short labels are not running text: centre or left-align them instead of
-     justifying, and never hyphenate them. */
   body.landing .strip-label,
   body.landing .product-hero .eyebrow {
     text-align: center;
@@ -3175,14 +3166,12 @@
     hyphens: none;
   }
 
-  /* The product hero lead is two centred lines, not justified running text. */
   body.landing .product-hero .hero-lead {
     text-align: center;
     -webkit-hyphens: none;
     hyphens: none;
   }
 
-  /* API section: text and roadmap beside a request against the real API. */
   .api-grid {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -3281,7 +3270,6 @@
     .code-frame pre { padding: 1.1rem; font-size: 11px; }
   }
 
-  /* Hero: the walkthrough on wide screens, the still on phones. */
   .product-hero .hero-still {
     display: none;
   }
@@ -3305,7 +3293,6 @@
     .ai-rules { grid-template-columns: 1fr; }
   }
 
-  /* Frontier and on-premises model pages (/mythos/, /daybreak/, /frontier-models/, /on-premises/). */
   .frontier-stats .eyebrow {
     margin-bottom: 3rem;
     color: rgba(255, 255, 255, 0.6);
@@ -3471,7 +3458,6 @@
     list-style: none;
   }
 
-  /* Service pages (_includes/pages/service.html). */
   .service-sources {
     margin: 0 0 3rem;
     text-align: center;

@@ -1,9 +1,3 @@
-{%- comment -%}
-  Service page, shared by every service and its translations. Each page sets
-  `service` in its front matter to a key of services.items in
-  _data/i18n/<lang>.yml, where its copy lives; services.order lists them for
-  the footer, the home page and "Other services".
-{%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign sv = t.services -%}
 {%- assign s = sv.items[page.service] -%}

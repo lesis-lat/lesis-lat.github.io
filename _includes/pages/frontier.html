@@ -1,9 +1,3 @@
-{%- comment -%}
-  Frontier model pages: /mythos/, /daybreak/ and /frontier-models/, in every
-  language. The page front matter sets `model` (mythos, daybreak or both); the
-  copy comes from _data/i18n/<lang>.yml (frontier) and the source links, which
-  are the same in every language, from _data/frontier_sources.yml.
-{%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign f = t.frontier -%}
 {%- assign p = f.pages[page.model] -%}

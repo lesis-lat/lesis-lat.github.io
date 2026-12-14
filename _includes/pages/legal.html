@@ -1,7 +1,3 @@
-{%- comment -%}
-  Privacy policy and terms of use, shared by every language.
-  include.doc is "privacy" or "terms"; the copy is t.privacy or t.terms.
-{%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign doc = t[include.doc] -%}
 {%- assign updated = t.legal_updated | replace: "{date}", t.legal_date -%}

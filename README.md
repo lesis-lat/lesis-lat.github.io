@@ -68,6 +68,24 @@ The site is published in English at the root, Portuguese (Brazil) under `/pt/` a
 ruby script/check_i18n.rb   # fails if a key, list item or {placeholder} is missing in a language
 ```
 
+Strings in `_data/i18n/` are output as HTML, and `{placeholders}` in them are filled by the templates.
+
+### Careers
+
+Each open position is a page with `layout: job`, addressed by a numeric id that is never reused:
+
+1. Pick an id: `shuf -i 1000000-9999999 -n1`.
+2. Copy `careers/_example.md` to `careers/<id>.md`, `pt/careers/<id>.md` and `es/careers/<id>.md`, with permalinks `/careers/<id>/`, `/pt/careers/<id>/` and `/es/careers/<id>/`.
+3. Fill in the front matter: `job_title`, `team`, `location`, `employment`, `summary` (shown on the listing), `order` (lowest first) and, optionally, `apply_url` for an external form. Without `apply_url`, the apply button writes to `careers_email` from `_config.yml`.
+
+`/careers/` lists every job page in the reader's language. To close a position, set `published: false` or delete its files.
+
+### Data files
+
+- `_data/clients.yml`: organizations LESIS has reported vulnerabilities to, shown under the home hero. Most came through their own bug bounty or disclosure programs, so the band is not a client list. `name` is required; `logo` points to an SVG or transparent PNG (about 200px wide) in `assets/images/clients/`, with `width` and `height` from its viewBox.
+- `_data/publications.yml`: the home page shows the first three entries, so reordering the file changes the selection. Fields: `title`, `description`, `topic`, `date`, `url` (the English post on blog.lesis.lat), and `pt`/`es` blocks with the same fields; English is used where they are missing.
+- `_data/frontier_sources.yml`: source links for `/mythos/`, `/daybreak/` and `/frontier-models/`, shared by every language.
+
 ### Project Structure
 
 ```

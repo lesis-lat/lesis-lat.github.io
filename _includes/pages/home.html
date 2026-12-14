@@ -1,14 +1,6 @@
-{%- comment -%}
-  Home page, shared by every language. index.html, pt/index.html and
-  es/index.html include it; the copy comes from _data/i18n/<lang>.yml (home).
-  Product screens are recordings in assets/video/ (the phone hero still is in
-  assets/images/product/); they show a fictional organization and are the
-  same in every language.
-{%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign h = t.home -%}
 {%- capture partnership_url %}{% include localized-url.html path="/partnership/" %}{% endcapture -%}
-{%- comment -%} Screens that play as a short recording of someone using the product; the rest are stills. Each recording ships as AV1, HEVC and H.264 so every browser gets the smallest file it can play. {%- endcomment -%}
 {%- assign product_videos = "analytics,finding,repositories,exploit-chains,resource-graph,knowledge,advisor" | split: "," -%}
 <section class="product-hero" data-chrome="light" aria-labelledby="hero-title">
   <div class="wrap">
@@ -23,7 +15,6 @@
   <div class="product-hero-shot">
     <figure class="product-frame">
       <div class="product-frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>platform.lesis.lat</span></div>
-      {%- comment -%} Wide screens get a recorded walkthrough; phones keep a still, where the whole window would be too small to read. {%- endcomment %}
       <button class="video-toggle hero-video-toggle" type="button" data-video-toggle data-pause-label="{{ h.media.pause | escape }}" data-play-label="{{ h.media.play | escape }}" aria-label="{{ h.media.pause | escape }}"></button>
       {%- assign hero_video = '/assets/video/hero' | relative_url %}
       <video class="product-video hero-video" data-product-video muted playsinline loop preload="none" data-poster="{{ hero_video }}-poster.webp" width="1440" height="900" aria-label="{{ h.hero.video_alt | escape }}"><source src="{{ hero_video }}.av1.webm" type='video/webm; codecs="av01.0.12M.08"'><source src="{{ hero_video }}.hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L153.B0"'><source src="{{ hero_video }}.mp4" type="video/mp4"></video>
@@ -214,52 +205,6 @@
     <p class="ways-partners reveal">{{ partners_text }}</p>
   </div>
 </section>
-
-{% comment %}
-<section class="section section-rule" id="team" data-chrome="light" aria-labelledby="team-title">
-  <div class="wrap">
-    <div class="section-heading">
-      <h2 id="team-title" class="eyebrow reveal">Team</h2>
-      <p class="section-intro reveal">An experienced team in static analysis, fuzzing, data mining and custom instrumentation. The approach remains grounded in rigorous, research-driven thinking.</p>
-    </div>
-    <ul class="team-strip">
-      <li class="reveal" style="--i:0">
-        <img src="{{ '/assets/images/heitor-640x800.webp' | relative_url }}" srcset="{{ '/assets/images/heitor-320x400.webp' | relative_url }} 320w, {{ '/assets/images/heitor-640x800.webp' | relative_url }} 640w" sizes="(max-width: 760px) 6.5rem, (max-width: 1080px) 25vw, 20rem" alt="Heitor Gouvêa" width="640" height="800" loading="lazy" decoding="async">
-        <div><h3>Heitor Gouvêa</h3><p>Founder, Managing Partner</p>
-          <ul class="social-icons">
-            <li><a href="https://github.com/htrgouvea" target="_blank" rel="noopener noreferrer" aria-label="Heitor on GitHub">{% include icon.html name="github" %}</a></li>
-            <li><a href="https://www.linkedin.com/in/htrgouvea/" target="_blank" rel="noopener noreferrer" aria-label="Heitor on LinkedIn">{% include icon.html name="linkedin" %}</a></li>
-            <li><a href="https://x.com/htrgouvea" target="_blank" rel="noopener noreferrer" aria-label="Heitor on Twitter">{% include icon.html name="twitter" %}</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="reveal" style="--i:1">
-        <img src="{{ '/assets/images/maria-640x800.webp' | relative_url }}" srcset="{{ '/assets/images/maria-320x400.webp' | relative_url }} 320w, {{ '/assets/images/maria-640x800.webp' | relative_url }} 640w" sizes="(max-width: 760px) 6.5rem, (max-width: 1080px) 25vw, 20rem" alt="Eduarda Dionisio" width="640" height="800" loading="lazy" decoding="async">
-        <div><h3>Eduarda Dionisio</h3><p>Associate Security Analyst</p>
-          <ul class="social-icons">
-            <li><a href="https://github.com/EduardaDT" target="_blank" rel="noopener noreferrer" aria-label="Maria on GitHub">{% include icon.html name="github" %}</a></li>
-            <li><a href="https://www.linkedin.com/in/eduardadionisio/" target="_blank" rel="noopener noreferrer" aria-label="Maria on LinkedIn">{% include icon.html name="linkedin" %}</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="reveal" style="--i:2">
-        <img src="{{ '/assets/images/lucas-640x800.webp' | relative_url }}" srcset="{{ '/assets/images/lucas-320x400.webp' | relative_url }} 320w, {{ '/assets/images/lucas-640x800.webp' | relative_url }} 640w" sizes="(max-width: 760px) 6.5rem, (max-width: 1080px) 25vw, 20rem" alt="Lucas V. Araujo" width="640" height="800" loading="lazy" decoding="async">
-        <div><h3>Lucas V. Araujo</h3><p>Security Researcher</p>
-          <ul class="social-icons">
-            <li><a href="https://github.com/LvMalware" target="_blank" rel="noopener noreferrer" aria-label="Lucas on GitHub">{% include icon.html name="github" %}</a></li>
-            <li><a href="https://www.linkedin.com/in/lvash/" target="_blank" rel="noopener noreferrer" aria-label="Lucas on LinkedIn">{% include icon.html name="linkedin" %}</a></li>
-            <li><a href="https://x.com/lvmalware" target="_blank" rel="noopener noreferrer" aria-label="Lucas on Twitter">{% include icon.html name="twitter" %}</a></li>
-          </ul>
-        </div>
-      </li>
-      <li class="reveal" style="--i:3">
-        <img src="{{ '/assets/images/yves-640x800.webp' | relative_url }}" srcset="{{ '/assets/images/yves-320x400.webp' | relative_url }} 320w, {{ '/assets/images/yves-640x800.webp' | relative_url }} 640w" sizes="(max-width: 760px) 6.5rem, (max-width: 1080px) 25vw, 20rem" alt="Yves" width="640" height="800" loading="lazy" decoding="async">
-        <div><h3>Yves</h3><p>Threat Detection Intern</p></div>
-      </li>
-    </ul>
-  </div>
-</section>
-{% endcomment %}
 
 <section class="closing" id="contact" data-chrome="dark" aria-labelledby="closing-title">
   <div class="closing-media" aria-hidden="true"><picture><source type="image/avif" srcset="{{ '/assets/images/switchboard-1000.avif' | relative_url }} 1000w, {{ '/assets/images/switchboard-1600.avif' | relative_url }} 1600w" sizes="100vw"><img src="{{ '/assets/images/switchboard-1600.webp' | relative_url }}" srcset="{{ '/assets/images/switchboard-1000.webp' | relative_url }} 1000w, {{ '/assets/images/switchboard-1600.webp' | relative_url }} 1600w" sizes="100vw" alt="" width="1600" height="1154" loading="lazy" decoding="async"></picture></div>

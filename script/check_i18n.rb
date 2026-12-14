@@ -1,12 +1,6 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Checks that every language file in _data/i18n/ has the same keys, list
-# lengths and {placeholders} as en.yml, so a string added in one language is
-# not left missing (and rendered empty) in another.
-#
-#   ruby script/check_i18n.rb
-
 require "yaml"
 
 module I18nCheck

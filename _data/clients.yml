@@ -1,15 +1,3 @@
-# Organizations LESIS has reported vulnerabilities to, shown in the band under
-# the hero. Most of these came through their own bug bounty or disclosure
-# programmes, so the section says so: it is not a client list.
-#
-# name  required, shown as text until a logo is supplied.
-# logo  optional. Drop an SVG (preferred) or a transparent PNG about 200px wide
-#       in assets/images/clients/ and point to it, for example:
-#         logo: "/assets/images/clients/uol.svg"
-#       Logos render at 1.75rem tall, in grayscale.
-# width, height  optional, the logo's proportions (an SVG's viewBox), so the band
-#       keeps its layout while logos load.
-
 - name: "Adobe"
   logo: "/assets/images/clients/adobe.svg"
   width: 949

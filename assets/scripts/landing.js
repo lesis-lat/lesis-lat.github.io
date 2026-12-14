@@ -237,8 +237,6 @@
   });
 })();
 
-// Product walkthroughs: play only while on screen, never for people who ask
-// for reduced motion, and always with a pause control.
 (function () {
   var videos = document.querySelectorAll("video[data-product-video]");
   if (!videos.length) return;
@@ -257,8 +255,6 @@
     button.setAttribute("aria-label", playing ? button.dataset.pauseLabel : button.dataset.playLabel);
   }
 
-  // Posters load only when their screen is near, or right away when it is
-  // already on screen; a hidden video (the hero on phones) never loads one.
   function loadPoster(video) {
     if (video.dataset.poster && !video.getAttribute("poster")) video.setAttribute("poster", video.dataset.poster);
   }
