@@ -24,15 +24,28 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      - name: Checkout the blog source
+        uses: actions/checkout@v7
+        with:
+          repository: lesis-lat/blog
+          path: blog-source
+          persist-credentials: false
+
       - name: Set up Ruby
         uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          ruby-version: "3.2"
+          working-directory: blog-source
           bundler-cache: true
           token: ""
 
-      - name: Fetch posts from blog.lesis.lat
-        run: bundle exec ruby script/sync_blog.rb
+      - name: Build the blog feed
+        working-directory: blog-source
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      - name: Sync posts from the blog feed
+        run: ruby script/sync_blog.rb blog-source/_site/feed.xml
 
       - name: Validate generated data
         run: >-
@@ -63,6 +76,6 @@ jobs:
           commit-message: "chore: sync blog posts from blog.lesis.lat"
           branch: "automation/sync-blog"
           title: "chore: sync blog posts from blog.lesis.lat"
-          body: "Automated sync of the English, Portuguese and Spanish post lists from https://blog.lesis.lat/feed.xml."
+          body: "Automated sync of the English, Portuguese and Spanish post lists, from the feed built from lesis-lat/blog."
           add-paths: |
             _data/blog.json
