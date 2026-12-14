@@ -32,7 +32,6 @@ module BlogSync
       http.request(request)
     end
     return response.body if response.is_a?(Net::HTTPSuccess)
-    return nil if response.is_a?(Net::HTTPForbidden)
 
     raise Error, "Blog feed returned HTTP #{response.code}; no blog data was changed."
   end
@@ -109,19 +108,13 @@ module BlogSync
   end
 
   def run(xml: nil, data_path: OUTPUT_PATH)
-    feed = xml || fetch_feed
-    if feed.nil?
-      puts "Skipped blog sync because #{FEED_URL} returned HTTP 403."
-      return
-    end
-
-    posts = sort_posts(parse(feed))
+    posts = sort_posts(parse(xml || fetch_feed))
     missing = LANGUAGES.reject { |language| posts.any? { |post| post["lang"] == language } }
     raise Error, "Blog feed has no #{missing.join(', ')} posts; no blog data was changed." unless missing.empty?
 
     atomic_write(data_path, "#{JSON.pretty_generate(posts)}\n")
     counts = LANGUAGES.map { |language| "#{posts.count { |post| post['lang'] == language }} #{language}" }
-    puts "Synced #{counts.join(', ')} blog posts from #{FEED_URL}."
+    puts "Synced #{counts.join(', ')} blog posts."
   rescue SystemCallError, SocketError, Timeout::Error, OpenSSL::SSL::SSLError => e
     raise Error, "Blog sync failed (#{e.class}). Existing blog data was preserved."
   end
@@ -129,8 +122,8 @@ end
 
 if $PROGRAM_NAME == __FILE__
   begin
-    BlogSync.run
-  rescue BlogSync::Error => e
+    BlogSync.run(xml: ARGV[0] && File.read(ARGV[0]))
+  rescue BlogSync::Error, SystemCallError => e
     warn "Error: #{e.message}"
     exit 1
   end
