@@ -22,8 +22,6 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-          # create-pull-request authenticates with its own token input; do not
-          # leave the job token in .git/config for every later step.
           persist-credentials: false
 
       - name: Set up Ruby
@@ -31,8 +29,6 @@ jobs:
         with:
           ruby-version: "3.2"
           bundler-cache: true
-          # Ruby downloads are public; do not hand the write-scoped job token
-          # to this action.
           token: ""
 
       - name: Fetch public newsletters from Kit
