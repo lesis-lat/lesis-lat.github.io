@@ -13,6 +13,13 @@ sitemap: false
     {%- endif %}
   </url>
 {%- endfor %}
+{%- for f in site.static_files %}
+  {%- unless f.extname == ".html" and f.name == "index.html" %}{% continue %}{% endunless %}
+  {%- if f.path contains "/404" or f.path contains "/internal/" or f.path contains "/es/careers/2489303/" or f.path contains "/media/" or f.path contains "/assets/" %}{% continue %}{% endif %}
+  <url>
+    <loc>{{ site.url }}{{ f.path | replace: 'index.html', '' }}</loc>
+  </url>
+{%- endfor %}
 {%- for edition in site.newsletters %}
   {%- if edition.sitemap == false or edition.published == false %}{% continue %}{% endif %}
   <url>
