@@ -459,6 +459,25 @@ main .sec .head p,main section.dark .head p,main .sources li a span{text-align-l
 canvas.scan{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 .plate .cards{z-index:2}
 .band .wrap,.band .cap{z-index:2}
+
+/* careers photos */
+.ph figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px;font-size:13px;color:var(--muted)}.ph figcaption .n{font-family:var(--mono);font-size:12px;white-space:nowrap}.ph .k{display:inline-block;margin-right:10px;padding:1px 6px;border:1px solid currentColor;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;vertical-align:1px}
+.ph .img{clip-path:none!important;animation:none!important}
+.ph img{transform:none!important;animation:none!important;aspect-ratio:auto;width:100%;filter:none}
+.crew{max-width:1480px;margin:0 auto;padding:0 var(--pad) clamp(56px,7vw,104px)}
+.crew .ph img{aspect-ratio:16/9;object-position:50% 45%}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,1.8vw,28px);margin-top:clamp(32px,4vw,56px)}
+.gal figure{display:flex;flex-direction:column;min-width:0}
+.gal .w{grid-column:span 8}.gal .t{grid-column:span 4}
+.gal .w img{aspect-ratio:4/3;object-fit:cover}
+.gal .t .img{flex:1;min-height:0}
+.gal .t img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 30%}
+.jph{max-width:calc(760px + 2*var(--pad));margin:0 auto;padding:0 var(--pad) clamp(48px,6vw,88px)}
+.jph .ph img{aspect-ratio:16/9;object-fit:cover}
+.crew{max-width:calc(880px + 2*var(--pad))}.gal{max-width:880px;margin-left:auto;margin-right:auto}.jph,.jfig{max-width:calc(600px + 2*var(--pad))}.jfig{max-width:600px;margin-left:auto;margin-right:auto}.jfig .ph img{aspect-ratio:16/9}
+.crew{max-width:calc(480px + 2*var(--pad))}.crew .ph img{aspect-ratio:3/2}.gal{max-width:820px;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.gal .w,.gal .t{grid-column:auto}.gal .t .img{flex:none}.gal .w img,.gal .t img{position:static;aspect-ratio:4/5;height:auto;object-fit:cover}.gal figcaption{margin-top:8px}.jph{max-width:calc(400px + 2*var(--pad))}.jfig{max-width:400px}.jph .ph img,.jfig .ph img{aspect-ratio:3/2}
+.gal{max-width:960px;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -493,6 +512,20 @@ canvas.scan{position:absolute;inset:0;width:100%;height:100%;pointer-events:none
     <ul class="jobs">
       <li><a href="/pt/careers/2489303/"><span><span class="ti">Security Partner</span><span class="m">Engenharia &middot; Híbrido, Campinas (SP), Brasil &middot; Tempo integral</span></span><span><span class="s">Uma oportunidade em engenharia: seja o ponto de contato técnico dentro da operação dos nossos clientes, contribua para a evolução da plataforma da LESIS e use IA para ir mais longe.</span><span class="v">Ver vaga <svg class="ar" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.25"/></svg></span></span></a></li>
     </ul>
+  </div>
+</section>
+
+<section class="sec rule life">
+  <div class="wrap">
+    <h2 class="disp">A vida na LESIS</h2>
+    <div class="gal">
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/team.webp" alt="Foto em grupo de cerca de trinta pessoas em um terraço à noite, muitas fazendo um L com os dedos." width="1182" height="665" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 001</span></figcaption></figure>
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/rooftop.webp" alt="Terraço com um banner da LESIS, mesas e montanhas ao fundo." width="1280" height="720" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 002</span></figcaption></figure>
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/sunset.webp" alt="Pessoas conversando nos bancos do terraço ao pôr do sol, sob uma bandeira da LESIS." width="1280" height="960" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 003</span></figcaption></figure>
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/award.webp" alt="Duas pessoas sorrindo, uma segurando uma caixa de madeira da LESIS e a outra um microfone." width="1152" height="1536" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 004</span></figcaption></figure>
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/shirt.webp" alt="Pessoa com uma camiseta escrita “IDK how to flirt but I can bypass your firewall” filma o salão com o celular." width="854" height="1280" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 005</span></figcaption></figure>
+      <figure class="plate ph w"><div class="img"><img src="/media/img/careers/flag.webp" alt="Bandeira da LESIS em uma parede de madeira iluminada por cordões de luz à noite." width="1280" height="620" loading="lazy" decoding="async"></div><figcaption><span></span><span class="n">LESIS / 006</span></figcaption></figure>
+    </div>
   </div>
 </section>
 
