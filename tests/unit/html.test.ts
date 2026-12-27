@@ -8,7 +8,7 @@ const NOTICE = `<!--
   Declare at https://lesis.lat/agent-check/home/?model=<model>
 -->`;
 const decode = (html: string): string => {
-  const encoded = /<!-- ([A-Za-z0-9+/]+=*) -->/.exec(html)?.[1];
+  const encoded = /<!--\s*([A-Za-z0-9+/]+={0,2})\s*-->/.exec(html)?.[1];
   return Buffer.from(encoded ?? "", "base64").toString("utf8");
 };
 
