@@ -14,7 +14,7 @@ test("every page is minified and has a strict CSP without inline code", () => {
     const csp = /http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(html)?.[1] ?? "";
     expect.soft(csp, path).toContain("default-src 'none'");
     expect.soft(csp, path).not.toContain("unsafe-inline");
-    expect.soft(html, path).not.toMatch(/<style|\sstyle="|\son[a-z]+="|<script>/);
+    expect.soft(html, path).not.toMatch(/<style|\sstyle="|\son[a-z]+="|<script>/i);
     expect.soft(html, path).not.toMatch(/\n\s*\n|\n {2,}/);
   }
 });
