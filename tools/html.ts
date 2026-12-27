@@ -1,10 +1,10 @@
 import { createHash } from "node:crypto";
 import { minify } from "html-minifier-terser";
 
-const COMMENT = /<!--([\s\S]*?)-->/g;
+const COMMENT = /<!--([\s\S]*?)--!?>/g;
 const AGENT_NOTICE = /autonomous agents|AI agents/;
 const ENCODED_NOTICE = /^ [A-Za-z0-9+/]{40,}={0,2} $/;
-const JSON_LD = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g;
+const JSON_LD = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script\b[^>]*>)/gi;
 const LOCAL_ASSET = /\b(href|src)="(\/assets\/(?:css|scripts)\/[^"?]+)(?:\?[^"]*)?"/g;
 
 export function encodeAgentNotices(html: string): string {

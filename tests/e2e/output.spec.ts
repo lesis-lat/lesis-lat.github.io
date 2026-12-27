@@ -5,7 +5,7 @@ import { builtPages, contentPages, SITE } from "./pages.ts";
 test.skip(({ isMobile }) => Boolean(isMobile), "The generated files do not depend on the device.");
 
 const decodeNotice = (html: string): string => {
-  const encoded = /<!-- ([A-Za-z0-9+/]{40,}=*) -->/.exec(html)?.[1] ?? "";
+  const encoded = /<!--\s*([A-Za-z0-9+/]{40,}={0,2})\s*-->/.exec(html)?.[1] ?? "";
   return Buffer.from(encoded, "base64").toString("utf8");
 };
 
@@ -14,7 +14,7 @@ test("every page is minified and has a strict CSP without inline code", () => {
     const csp = /http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(html)?.[1] ?? "";
     expect.soft(csp, path).toContain("default-src 'none'");
     expect.soft(csp, path).not.toContain("unsafe-inline");
-    expect.soft(html, path).not.toMatch(/<style|\sstyle="|\son[a-z]+="|<script>/i);
+    expect.soft(html, path).not.toMatch(/<style\b|\sstyle\s*=|\son[a-z]+\s*=|<script\b(?![^>]*\s(?:src|type)\s*=)/i);
     expect.soft(html, path).not.toMatch(/\n\s*\n|\n {2,}/);
   }
 });
