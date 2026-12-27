@@ -5,3 +5,12 @@ vendor/
 *.tmp
 /newsletter-preview.png
 .claude/
+
+node_modules/
+assets/css/
+assets/scripts/
+coverage/
+reports/
+.stryker-tmp/
+test-results/
+playwright-report/

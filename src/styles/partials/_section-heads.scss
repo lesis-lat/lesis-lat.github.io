@@ -1,0 +1,26 @@
+.sec {
+  padding: clamp(72px, 8vw, 120px) 0;
+}
+
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 88px);
+  align-items: end;
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.head h2 {
+  font-weight: 300;
+  font-size: clamp(28px, 2.6vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.head p {
+  max-width: 48ch;
+  color: var(--muted);
+  font-size: 15px;
+}

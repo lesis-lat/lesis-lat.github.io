@@ -1,0 +1,56 @@
+.contact {
+  background: var(--paper-deep);
+}
+
+.contact .grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(32px, 5vw, 88px);
+  align-items: start;
+}
+
+.contact h2 {
+  font-weight: 300;
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.contact .lead {
+  margin-top: 28px;
+  max-width: 40ch;
+}
+
+dl.mails {
+  border-top: 1px solid var(--ink);
+}
+
+.mails div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+
+.mails dt {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.mails dd a {
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.mails dd a:hover {
+  border-color: var(--ink);
+}
+
+.contact .acts {
+  margin-top: 32px;
+}

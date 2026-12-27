@@ -1,0 +1,9 @@
+main .model-note {
+  max-width: 62ch;
+  margin: clamp(32px, 4vw, 48px) auto 0;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: justify;
+  text-align-last: center;
+  hyphens: auto;
+}

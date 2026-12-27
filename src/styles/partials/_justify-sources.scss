@@ -1,0 +1,9 @@
+main .sub .head p, main #pesquisa .head p, main .rules li, main .sources li a span, main .sources li span {
+  text-align: justify !important;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+main .sec .head p, main section.dark .head p, main .sources li a span {
+  text-align-last: center;
+}

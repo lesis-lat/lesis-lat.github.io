@@ -1,0 +1,189 @@
+.ph figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ph figcaption .n {
+  font-family: var(--mono);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.ph .k {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 1px 6px;
+  border: 1px solid currentColor;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+
+.ph .img {
+  clip-path: none !important;
+  animation: none !important;
+}
+
+.ph img {
+  transform: none !important;
+  animation: none !important;
+  aspect-ratio: auto;
+  width: 100%;
+  filter: none;
+}
+
+.crew {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 var(--pad) clamp(56px, 7vw, 104px);
+}
+
+.crew .ph img {
+  aspect-ratio: 16/9;
+  object-position: 50% 45%;
+}
+
+.gal {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 28px);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+.gal figure {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.gal .w {
+  grid-column: span 8;
+}
+
+.gal .t {
+  grid-column: span 4;
+}
+
+.gal .w img {
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.gal .t .img {
+  flex: 1;
+  min-height: 0;
+}
+
+.gal .t img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.jph {
+  max-width: calc(760px + 2 * var(--pad));
+  margin: 0 auto;
+  padding: 0 var(--pad) clamp(48px, 6vw, 88px);
+}
+
+.jfig {
+  margin: clamp(8px, 2vw, 24px) 0 clamp(40px, 5vw, 64px);
+}
+
+.jfig .ph img {
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.jph .ph img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.crew {
+  max-width: calc(880px + 2 * var(--pad));
+}
+
+.gal {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.jph, .jfig {
+  max-width: calc(600px + 2 * var(--pad));
+}
+
+.jfig {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.jfig .ph img {
+  aspect-ratio: 16/9;
+}
+
+.crew {
+  max-width: calc(480px + 2 * var(--pad));
+}
+
+.crew .ph img {
+  aspect-ratio: 3/2;
+}
+
+.gal {
+  max-width: 720px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gal .w, .gal .t {
+  grid-column: auto;
+}
+
+.gal .t .img {
+  flex: none;
+}
+
+.gal .w img, .gal .t img {
+  position: static;
+  aspect-ratio: 4/5;
+  height: auto;
+  object-fit: cover;
+}
+
+.gal figcaption {
+  margin-top: 8px;
+}
+
+.jph {
+  max-width: calc(400px + 2 * var(--pad));
+}
+
+.jfig {
+  max-width: 400px;
+}
+
+.jph .ph img, .jfig .ph img {
+  aspect-ratio: 3/2;
+}
+
+.gal {
+  max-width: 960px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 760px) {
+  .gal {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

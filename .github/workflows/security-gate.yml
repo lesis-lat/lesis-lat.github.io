@@ -18,15 +18,18 @@ jobs:
       MAX_HIGH: 0
       MAX_MEDIUM: 0
       MAX_LOW: 0
-      GITHUB_TOKEN: ${{ secrets.TOKEN }}
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v7
+      uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
 
     - name: Pull Docker image from GitHub Container Registry
       run: docker pull ghcr.io/lesis-lat/security-gate/security-gate:latest
 
     - name: Verify security alerts from GHAS
+      env:
+        GITHUB_TOKEN: ${{ secrets.TOKEN }}
       run: |
         docker run ghcr.io/lesis-lat/security-gate/security-gate:latest \
         -t "$GITHUB_TOKEN" \

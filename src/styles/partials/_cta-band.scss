@@ -1,0 +1,120 @@
+.band {
+  position: relative;
+  background: var(--night);
+  color: var(--on-night);
+  overflow: hidden;
+}
+
+.band img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: grayscale(1) contrast(1.1);
+}
+
+.band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0.7) 45%, rgba(10, 10, 10, 0.25) 100%);
+}
+
+.band .wrap {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(100px, 12vw, 180px);
+  padding-bottom: clamp(64px, 7vw, 96px);
+}
+
+.band h2 {
+  font-weight: 300;
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.band .intro {
+  margin-top: 20px;
+  max-width: 50ch;
+  color: var(--on-night);
+  font-size: 16px;
+}
+
+.band .cap {
+  position: relative;
+  z-index: 1;
+  font-size: 13px;
+  color: var(--on-night-muted);
+  padding: 0 var(--pad) 28px;
+  max-width: 1480px;
+  margin: 0 auto;
+}
+
+.band.closing .wrap {
+  padding-top: clamp(88px, 10vw, 150px);
+}
+
+.band.closing h2 span {
+  display: block;
+}
+
+.band.closing .acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.band .btn {
+  border-color: var(--on-night);
+  color: var(--on-night);
+}
+
+.band .btn.solid {
+  background: var(--on-night);
+  color: var(--ink);
+}
+
+.band .btn.solid:hover {
+  background: #fff;
+}
+
+.band .btn.line:hover {
+  background: var(--on-night);
+  color: var(--ink);
+}
+
+.band.closing .wrap {
+  text-align: center;
+}
+
+.band.closing h2 {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.band.closing .intro, .band.closing p:not(.cap) {
+  max-width: 52ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  text-align-last: center;
+}
+
+.band.closing .acts {
+  justify-content: center;
+}
+
+.band.closing::after {
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.72) 0%, rgba(10, 10, 10, 0.84) 100%);
+}
+
+.band.closing .intro {
+  text-align: justify !important;
+  text-align-last: center;
+  hyphens: auto;
+}

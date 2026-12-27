@@ -1,0 +1,118 @@
+main .svc-hero, main .phead, main .page-head {
+  grid-template-columns: 1fr !important;
+  justify-items: center;
+  text-align: center;
+  gap: 26px;
+  align-items: start;
+}
+
+main .ph .head {
+  grid-template-columns: 1fr !important;
+  justify-items: center;
+  text-align: center;
+  gap: 24px;
+}
+
+main .svc-hero h1, main .phead h1, main .page-head h1, main .ph h1 {
+  max-width: 22ch;
+  margin: 0 auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+main .svc-hero > div:first-child, main .phead > div, main .page-head > .lead, main .ph .head > div {
+  width: 100%;
+  max-width: 36em;
+  margin: 0 auto;
+}
+
+main .svc-hero > div:first-child h1 {
+  max-width: 22ch;
+}
+
+main .svc-hero > div:first-child h1 + .lead {
+  margin-top: 26px;
+}
+
+main .svc-hero .lead, main .phead .lead, main .page-head .lead p, main .ph .lead, main .ph .meta {
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify !important;
+  text-align-last: center;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+main .svc-hero .acts, main .phead .acts, main .page-head .acts, main .ph .acts {
+  justify-content: center;
+}
+
+main .svc-hero .facts {
+  width: 100%;
+  max-width: 1180px;
+  margin: clamp(40px, 5vw, 72px) auto 0;
+  border-top: 0;
+  text-align: left;
+}
+
+main .svc-hero .facts .cap {
+  text-align: center;
+  border-bottom: 0;
+  padding: 0 0 22px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+main .svc-hero .facts dl {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 40px;
+}
+
+main .svc-hero .facts dl > div {
+  display: block;
+  padding: 0;
+  border: 0;
+}
+
+main .svc-hero .facts dt {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0 0 14px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+main .svc-hero .facts dd {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: justify;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+@media (max-width: 1000px) {
+  main .svc-hero .facts dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  main .svc-hero .facts dl {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+main .sub .head p, main #pesquisa .head p, main .rules li, main .sources li a span, main .sources li span {
+  text-align: justify !important;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+main .sec .head p, main section.dark .head p, main .sources li a span {
+  text-align-last: center;
+}

@@ -1,0 +1,59 @@
+table.ledger {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.ledger th {
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: left;
+  padding: 0 16px 14px 0;
+  border-bottom: 1px solid var(--ink);
+}
+
+.ledger td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: baseline;
+}
+
+.ledger td:first-child {
+  width: 90px;
+  color: var(--muted);
+}
+
+.ledger td:nth-child(2) {
+  width: 180px;
+  color: var(--muted);
+}
+
+.ledger td.w {
+  color: var(--ink);
+}
+
+.ledger td.w a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid transparent;
+}
+
+.ledger td.w a:hover {
+  border-color: var(--ink);
+}
+
+.ledger td.o {
+  text-align: right;
+  color: var(--muted);
+  padding-right: 0;
+}
+
+.ledger tr {
+  transition: background 0.2s;
+}
+
+.ledger tbody tr:hover {
+  background: var(--paper-deep);
+}

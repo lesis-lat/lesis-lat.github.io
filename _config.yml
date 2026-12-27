@@ -18,6 +18,22 @@ exclude:
   - SECURITY.md
   - .editorconfig
   - script
+  - src
+  - tests
+  - tools
+  - reports
+  - coverage
+  - test-results
+  - playwright-report
+  - node_modules
+  - vendor
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - "*.config.ts"
+  - stryker.config.json
+  - Gemfile
+  - Gemfile.lock
 
 languages: ["en", "pt", "es"]
 

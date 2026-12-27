@@ -1,0 +1,13 @@
+$delays: (1: 2.4s, 2: 6s, 3: 9.6s);
+
+@each $index, $delay in $delays {
+  .sla-d#{$index} {
+    --d: #{$delay};
+  }
+}
+
+@each $width in 92, 100 {
+  .sla-#{$width} {
+    --p: #{$width}%;
+  }
+}

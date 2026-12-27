@@ -1,0 +1,231 @@
+main p, main dd, main .sm {
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+main .lead, main .cols p, main .pillars p, main .steps p, main .facts dd, main .prose p, main .intro, main .tx p, main .rows p, main .row p, main .grid-items p, main .feat p, main .safe p, main .band p, main .sec .txt p, main .split p, main .note, main .body p, main .doc p, main .quote p {
+  text-align: justify;
+}
+
+main .sec .head {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 18px;
+  align-items: center;
+}
+
+main .sec .head h2 {
+  max-width: 26ch;
+  margin: 0 auto;
+}
+
+main .sec .head p, main .sec .head .intro {
+  max-width: 60ch;
+  margin: 0 auto;
+  text-align: justify;
+  text-align-last: center;
+}
+
+main .head h2 br {
+  display: none;
+}
+
+#outros .head h2, #registro .head h2 {
+  font-size: clamp(22px, 2vw, 28px);
+  font-weight: 300;
+  letter-spacing: -0.01em;
+}
+
+main .cols {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+main .sources {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+main .sources ul {
+  justify-content: center;
+}
+
+main .pillars > li, main ol.steps {
+  border-top: 0;
+  padding-top: 0;
+}
+
+main .pillars .lb {
+  margin-bottom: 6px;
+}
+
+main .pillars h3, main .steps h3 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 0 0 14px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+main .steps li > p:first-child {
+  margin-bottom: 6px;
+}
+
+.band.closing .wrap {
+  text-align: center;
+}
+
+.band.closing h2 {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.band.closing .intro, .band.closing p:not(.cap) {
+  max-width: 52ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  text-align-last: center;
+}
+
+.band.closing .acts {
+  justify-content: center;
+}
+
+.band.closing::after {
+  background: linear-gradient(180deg, rgba(10, 10, 10, 0.72) 0%, rgba(10, 10, 10, 0.84) 100%);
+}
+
+main .wrap.split {
+  grid-template-columns: 1fr !important;
+  justify-items: center;
+  text-align: center;
+  gap: 28px;
+}
+
+main .wrap.split .prose {
+  max-width: 62ch;
+  margin: 0 auto;
+}
+
+main .wrap.split .prose p, main .wrap.split > p {
+  text-align: justify;
+  text-align-last: center;
+}
+
+main .wrap.split h2, main .sec > .wrap > h2, main h2.disp {
+  text-align: center;
+  max-width: 26ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-wrap: balance;
+}
+
+main .sec > .wrap > h2 + .cols, main h2.disp + .cols {
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+main .cols > div > h3, main .cols > li > h3 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0 0 14px;
+  padding: 0 0 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+main .sec.contact .wrap.grid, main .band:not(.closing) .wrap {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+}
+
+main .sec.contact .wrap.grid p, main .band:not(.closing) .wrap p {
+  max-width: 52ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  text-align-last: center;
+}
+
+main section.dark .head {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+main section.dark .head p {
+  max-width: 60ch;
+  margin: 0 auto;
+  text-align: justify;
+  text-align-last: center;
+}
+
+main section.cta .wrap, main section.mediab .wrap {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px;
+}
+
+main section.cta .wrap p, main section.mediab .wrap p {
+  max-width: 52ch;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+main section.cta .acts, main section.mediab .acts {
+  justify-content: center;
+  margin-top: 0;
+}
+
+.band.closing .row {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px;
+  grid-template-columns: none;
+}
+
+.band.closing .row p {
+  max-width: 52ch;
+  margin: 0 auto;
+  text-align: center;
+}
+
+main .sec.contact .acts, main .band:not(.closing) .acts {
+  justify-content: center;
+}
+
+main .sec.contact dl.mails {
+  width: min(640px, 100%);
+  text-align: left;
+}
+
+main .cols:has(> div > h3), main .cols:has(> li > h3) {
+  border-top: 0;
+  padding-top: 0;
+}
+
+main .sec.contact .wrap.grid {
+  gap: 20px;
+}
+
+main .sec.contact .acts {
+  margin-top: 16px;
+}
+
+main .sec.contact .wrap.grid p, main .band:not(.closing) .wrap p {
+  text-align: center;
+}

@@ -1,0 +1,78 @@
+.band {
+  position: relative;
+  background: var(--night);
+  color: var(--on-night);
+  overflow: hidden;
+}
+
+.band img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: grayscale(1) contrast(1.1);
+}
+
+.band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0.7) 45%, rgba(10, 10, 10, 0.25) 100%);
+}
+
+.band .wrap {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(100px, 12vw, 180px);
+  padding-bottom: clamp(64px, 7vw, 96px);
+}
+
+.band h2 {
+  font-weight: 300;
+  font-size: clamp(30px, 3.2vw, 46px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.band .intro {
+  margin-top: 20px;
+  max-width: 50ch;
+  color: var(--on-night);
+  font-size: 16px;
+}
+
+.areas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(20px, 2.5vw, 40px);
+  margin-top: clamp(72px, 9vw, 140px);
+  border-top: 1px solid rgba(233, 231, 225, 0.28);
+  padding-top: 28px;
+}
+
+.areas h3 {
+  font-weight: 400;
+  font-size: 17px;
+  color: #fff;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+
+.areas p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--on-night-muted);
+}
+
+.band .cap {
+  position: relative;
+  z-index: 1;
+  font-size: 13px;
+  color: var(--on-night-muted);
+  padding: 0 var(--pad) 28px;
+  max-width: 1480px;
+  margin: 0 auto;
+}

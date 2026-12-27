@@ -1,10 +1,10 @@
-label: "EN"              # language switcher, header
-name: "English"          # language switcher, footer
-html_lang: "en"          # <html lang>
-hreflang: "en"           # <link rel="alternate" hreflang>
+label: "EN"
+name: "English"
+html_lang: "en"
+hreflang: "en"
 og_locale: "en_US"
-prefix: ""               # URL prefix; English lives at the root
-language: "Language"     # language switcher label for screen readers
+prefix: ""
+language: "Language"
 month_year: "{month} {year}"
 months: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
@@ -232,7 +232,7 @@ home:
       In a demo we walk through the platform with a fictional organization, then talk about yours: what you run, who looks after it and where your findings live today.
 
 subscribe: "Subscribe"
-blog_home: "https://blog.lesis.lat/en/"   # the blog's home page in this language
+blog_home: "https://blog.lesis.lat/en/"
 
 blog:
   eyebrow: "Blog"
@@ -978,7 +978,7 @@ press:
     black: "Black"
     white: "White"
     download: "Download"
-    alt: "LESIS {asset}, {color}"   # image description, e.g. "LESIS horizontal logo, black"
+    alt: "LESIS {asset}, {color}"
     alt_horizontal: "horizontal logo"
     alt_logo: "logo"
     alt_symbol: "symbol"

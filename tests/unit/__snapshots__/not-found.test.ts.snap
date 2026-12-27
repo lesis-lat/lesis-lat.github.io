@@ -1,0 +1,39 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`localizeNotFound > translates every string in es 1`] = `
+{
+  "lang": "es",
+  "texts": [
+    "Página no encontrada",
+    "Esta línea no está conectada.",
+    "La página que buscaste cambió de dirección o nunca existió. La operadora puede comunicarte con una de estas:",
+    "Inicio",
+    "Plataforma",
+    "Publicaciones",
+    "Hablar con el equipo",
+    "Foto",
+    "Del archivo: una central telefónica, años 1940.",
+    "Kept",
+  ],
+  "title": "Página no encontrada | LESIS",
+}
+`;
+
+exports[`localizeNotFound > translates every string in pt 1`] = `
+{
+  "lang": "pt-BR",
+  "texts": [
+    "Página não encontrada",
+    "Esta linha não está conectada.",
+    "A página que você procurou mudou de endereço ou nunca existiu. A telefonista pode transferir você para uma destas:",
+    "Início",
+    "Plataforma",
+    "Publicações",
+    "Falar com o time",
+    "Foto",
+    "Do arquivo: uma central telefônica, anos 1940.",
+    "Kept",
+  ],
+  "title": "Página não encontrada | LESIS",
+}
+`;

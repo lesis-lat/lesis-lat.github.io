@@ -1,0 +1,83 @@
+a, button, summary, input {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease, scale 0.15s ease;
+  -webkit-tap-highlight-color: rgba(120, 120, 120, 0.18);
+}
+
+.btn, .langs-btn, .menu-btn {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, scale 0.15s ease;
+}
+
+a:active {
+  opacity: 0.6;
+}
+
+button:not(:disabled):active, .btn:active {
+  opacity: 1;
+  scale: 0.96;
+}
+
+@media (scripting: enabled) and (min-width: 961px) {
+  .langs .langs-list {
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 0.2s ease, opacity 0.2s ease, visibility 0s linear 0.2s;
+  }
+  .langs.open .langs-list {
+    visibility: visible;
+    opacity: 1;
+    clip-path: inset(0);
+    transition: clip-path 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.15s ease;
+  }
+}
+
+@media (scripting: enabled) and (max-width: 960px) {
+  header.top nav {
+    display: flex;
+    visibility: hidden;
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 0.25s ease, visibility 0s linear 0.25s;
+  }
+  header.top.open nav {
+    visibility: visible;
+    clip-path: inset(0);
+    transition: clip-path 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  header.top nav > * {
+    opacity: 0;
+    translate: 0 -10px;
+    transition: opacity 0.15s ease, translate 0.25s ease, color 0.2s ease;
+  }
+  header.top.open nav > * {
+    opacity: 1;
+    translate: 0 0;
+    transition: opacity 0.3s ease var(--delay, 0s), translate 0.45s cubic-bezier(0.16, 1, 0.3, 1) var(--delay, 0s), color 0.2s ease;
+  }
+  header.top.open nav > a:active {
+    opacity: 0.6;
+    transition-delay: 0s;
+  }
+  header.top nav > :nth-child(2) {
+    --delay: 0.05s;
+  }
+  header.top nav > :nth-child(3) {
+    --delay: 0.1s;
+  }
+  header.top nav > :nth-child(4) {
+    --delay: 0.15s;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+}

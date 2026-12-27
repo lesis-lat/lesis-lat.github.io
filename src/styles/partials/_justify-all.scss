@@ -1,0 +1,16 @@
+main .others .sm, main .figs .t, main .prose li, main .split li, main .items p, main .feat .txt > p, main .feat li, main article dl dd, main .fine, main .jobs .s, main table.models td, main .pillars ul li, main .contact .lead, main .sec.contact .wrap.grid p, main .safe .intro {
+  text-align: justify !important;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
+
+main .jobs .s {
+  display: block;
+}
+
+main .band.closing .row p, main section.cta .wrap p, main section.mediab .wrap p, main .sec.contact .wrap.grid p, main .band:not(.closing) .wrap p.intro, main .band:not(.closing) .wrap p:not(.cap) {
+  text-align: justify !important;
+  text-align-last: center;
+  hyphens: auto;
+  hyphenate-limit-chars: 9 4 4;
+}
