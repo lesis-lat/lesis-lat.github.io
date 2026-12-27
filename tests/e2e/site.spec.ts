@@ -181,3 +181,39 @@ test("every page outside the newsletter only loads its files from this site", ({
     });
   expect(external).toEqual([]);
 });
+
+test.describe("cookie notice", () => {
+  test.use({ consent: null });
+
+  test("Google is only contacted after the visitor accepts, and the choice can be withdrawn", async ({ page, context }) => {
+    const google: string[] = [];
+    page.on("request", (request) => {
+      if (request.url().includes("google")) google.push(request.url());
+    });
+    const notice = page.locator(".cookie-notice");
+    const [deny, grant] = [notice.getByRole("button").first(), notice.getByRole("button").last()];
+    await page.goto("/about/");
+    await expect(notice).toBeVisible();
+    await expect(notice).toBeInViewport({ ratio: 1 });
+    await page.mouse.move(20, 20);
+    await page.keyboard.press("Tab");
+    await page.waitForTimeout(3500);
+    expect(google).toEqual([]);
+
+    await deny.click();
+    await expect(notice).toBeHidden();
+    await page.reload();
+    await expect(page.locator(".cookie-settings")).toBeAttached();
+    await expect(notice).toBeHidden();
+
+    await page.locator(".cookie-settings").click();
+    await expect(notice).toBeVisible();
+    await grant.click();
+    await expect.poll(() => google.length).toBe(1);
+
+    await context.addCookies([{ name: "_ga", value: "1", domain: new URL(page.url()).hostname, path: "/" }]);
+    await page.locator(".cookie-settings").click();
+    await deny.click();
+    expect((await context.cookies()).map((cookie) => `${cookie.name}=${cookie.value}`)).toEqual(["lesis_consent=denied"]);
+  });
+});

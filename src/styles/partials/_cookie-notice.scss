@@ -1,0 +1,133 @@
+.cookie-notice {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 90;
+  visibility: hidden;
+  box-sizing: border-box;
+  width: min(440px, calc(100vw - 40px));
+  max-height: calc(100vh - 40px);
+  padding: 24px;
+  overflow-y: auto;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  opacity: 0;
+  translate: 0 16px;
+  transition: opacity 0.2s ease, translate 0.2s ease, visibility 0s linear 0.2s;
+}
+
+.cookie-notice.is-open {
+  visibility: visible;
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity 0.3s ease, translate 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cookie-notice .cookie-notice-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.3;
+}
+
+.cookie-notice-title:focus {
+  outline: none;
+}
+
+.cookie-notice.cookie-notice p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: left;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+
+.cookie-notice ul {
+  margin: 16px 0;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+}
+
+.cookie-notice li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.cookie-notice li p {
+  grid-column: 1 / -1;
+}
+
+.cookie-notice strong {
+  font-weight: 500;
+}
+
+.cookie-notice-status {
+  color: var(--muted);
+}
+
+.cookie-notice.cookie-notice .cookie-notice-current:not(:empty) {
+  margin-bottom: 16px;
+  color: var(--ink);
+}
+
+.cookie-notice-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cookie-notice-choice {
+  padding: 12px 8px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease, scale 0.15s ease;
+}
+
+.cookie-notice-choice:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.cookie-notice-choice:active {
+  scale: 0.96;
+}
+
+.cookie-notice-policy, .cookie-settings {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.cookie-settings {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.cookie-settings:hover {
+  color: #fff;
+}
+
+@media print {
+  .cookie-notice {
+    display: none;
+  }
+}

@@ -1,0 +1,29 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the cookie notice > speaks the language of the page: en 1`] = `
+[
+  "Cookies on this siteYou decide about everything that is not essential, and you can change your mind through the Cookies link in the footer.NecessaryAlways onSecurity, protection against bots and remembering this choice.AnalyticsOptionalGoogle Analytics: pages visited, device and approximate location.Refuse analyticsAccept analyticsPrivacy policy",
+  "https://lesis.lat/privacy-policy/",
+]
+`;
+
+exports[`the cookie notice > speaks the language of the page: es 1`] = `
+[
+  "Cookies en este sitioTú decides sobre todo lo que no es esencial y puedes cambiar de opinión desde el enlace Cookies, en el pie de página.NecesariasSiempre activasSeguridad, protección contra bots y el recuerdo de esta elección.AnalíticaOpcionalGoogle Analytics: páginas visitadas, dispositivo y ubicación aproximada.Rechazar analíticaAceptar analíticaPolítica de privacidad",
+  "https://lesis.lat/es/privacy-policy/",
+]
+`;
+
+exports[`the cookie notice > speaks the language of the page: fr 1`] = `
+[
+  "Cookies on this siteYou decide about everything that is not essential, and you can change your mind through the Cookies link in the footer.NecessaryAlways onSecurity, protection against bots and remembering this choice.AnalyticsOptionalGoogle Analytics: pages visited, device and approximate location.Refuse analyticsAccept analyticsPrivacy policy",
+  "https://lesis.lat/privacy-policy/",
+]
+`;
+
+exports[`the cookie notice > speaks the language of the page: pt-BR 1`] = `
+[
+  "Cookies neste siteVocê decide sobre tudo o que não é essencial e pode mudar de ideia pelo link Cookies, no rodapé.NecessáriosSempre ativosSegurança, proteção contra robôs e a lembrança desta escolha.AnáliseOpcionalGoogle Analytics: páginas visitadas, dispositivo e localização aproximada.Recusar análiseAceitar análisePolítica de privacidade",
+  "https://lesis.lat/pt/privacy-policy/",
+]
+`;

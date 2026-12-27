@@ -1,4 +1,4 @@
-const MEASUREMENT_ID = "G-BF7S2MHBGH";
+export const MEASUREMENT_ID = "G-BF7S2MHBGH";
 const FALLBACK_DELAY = 3000;
 const INTERACTIONS = ["click", "scroll", "keydown", "mousemove", "touchstart"] as const;
 

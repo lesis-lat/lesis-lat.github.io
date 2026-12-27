@@ -1,4 +1,4 @@
-import { initAnalytics } from "./modules/analytics.ts";
+import { initCookieNotice } from "./modules/cookie-notice.ts";
 import { initMenu, initStickyHeader } from "./modules/header.ts";
 import { initHowSteps } from "./modules/how-steps.ts";
 import { initLanguageMenu } from "./modules/language-menu.ts";
@@ -15,4 +15,4 @@ if (header) {
 initProductVideos();
 initHowSteps();
 loadOnFirstPointerMove(async () => (await import("./modules/scan.ts")).initScan());
-initAnalytics();
+initCookieNotice();

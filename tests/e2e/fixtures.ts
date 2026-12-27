@@ -1,8 +1,10 @@
 import { test as base, expect } from "@playwright/test";
 
-export const test = base.extend<{ problems: string[] }>({
+export const test = base.extend<{ consent: "denied" | "granted" | null; problems: string[] }>({
+  consent: ["denied", { option: true }],
   problems: [
-    async ({ page }, use) => {
+    async ({ page, context, baseURL, consent }, use) => {
+      if (consent && baseURL) await context.addCookies([{ name: "lesis_consent", value: consent, url: baseURL }]);
       const problems: string[] = [];
       await page.route(
         (url) => url.hostname !== "127.0.0.1",
