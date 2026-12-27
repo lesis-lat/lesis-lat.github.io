@@ -217,3 +217,14 @@ test.describe("cookie notice", () => {
     expect((await context.cookies()).map((cookie) => `${cookie.name}=${cookie.value}`)).toEqual(["lesis_consent=denied"]);
   });
 });
+
+for (const path of ["/pt/privacy-policy/", "/terms-of-use/"]) {
+  test(`the text of ${path} is centred`, async ({ page }) => {
+    await page.goto(path);
+    const offset = await page.locator(".doc .body").evaluate((element) => {
+      const { left, right } = element.getBoundingClientRect();
+      return Math.abs(left + right - document.documentElement.clientWidth);
+    });
+    expect(offset).toBeLessThanOrEqual(2);
+  });
+}
