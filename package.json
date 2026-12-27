@@ -25,7 +25,7 @@
     "esbuild": "0.28.2",
     "html-minifier-terser": "8.0.0",
     "jsdom": "31.3.0",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2"
   }
