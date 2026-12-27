@@ -41,7 +41,7 @@ This repository contains the source code of the **LESIS official website** (www.
 git clone https://github.com/lesis-lat/lesis-lat.github.io.git
 cd lesis-lat.github.io
 
-# Install dependencies (requires Ruby 4.0, Bundler and Node.js 24)
+# Install dependencies (requires Ruby 4.0, Bundler and Node.js 26)
 bundle install
 npm ci --ignore-scripts
 

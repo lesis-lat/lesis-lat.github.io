@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22.18"
+    "node": ">=26"
   },
   "scripts": {
     "build": "npm run build:assets && npm run build:site && npm run build:html",
@@ -25,8 +25,14 @@
     "esbuild": "0.28.2",
     "html-minifier-terser": "8.0.0",
     "jsdom": "31.3.0",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "typescript": "7.1.2",
     "vitest": "5.1.2"
+  },
+  "overrides": {
+    "minimatch": "11.0.28",
+    "vite": {
+      "sass": "$sass"
+    }
   }
 }

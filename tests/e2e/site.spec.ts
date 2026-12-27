@@ -16,7 +16,7 @@ for (const path of TEMPLATES) {
 test("images far below the screen are requested only when the visitor gets close", async ({ page }) => {
   const requested: string[] = [];
   page.on("request", (request) => requested.push(new URL(request.url()).pathname));
-  await page.goto("/consultancy/", { waitUntil: "networkidle" });
+  await page.goto("/platform/", { waitUntil: "networkidle" });
   const isBand = (path: string): boolean => path.includes("switchboard");
   expect(requested.filter(isBand)).toEqual([]);
   const band = page.locator(".band.closing img");

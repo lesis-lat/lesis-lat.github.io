@@ -1,0 +1,6 @@
+name: Site CodeQL configuration
+
+paths-ignore:
+  - _site
+  - assets/**/*.min.js
+  - node_modules
