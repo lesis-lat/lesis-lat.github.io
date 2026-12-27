@@ -169,9 +169,9 @@ module NewsletterSync
 
   def clean_text(value)
     text = value.to_s.dup
-    text.gsub!(/<script\b[^>]*>.*?<\/script\s*>/im, " ")
-    text.gsub!(/<style\b[^>]*>.*?<\/style\s*>/im, " ")
-    text.gsub!(/<(?:script|style)\b[^>]*>.*\z/im, " ")
+    fragment = Nokogiri::HTML5.fragment(text)
+    fragment.css("script,style").each(&:remove)
+    text = fragment.to_html
     text.gsub!(/<!--.*?-->/m, " ")
     text.gsub!(/<[^>]*>/m, " ")
     text.gsub!(/&(#{HTML_ENTITIES.keys.join('|')});/i) { HTML_ENTITIES[Regexp.last_match(1).downcase] }
