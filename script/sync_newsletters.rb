@@ -200,6 +200,15 @@ module NewsletterSync
       inside_section = true if level == 1
       heading.name = "h#{[level + 1, 6].min}" if inside_section
     end
+    close_heading_gaps(fragment)
+  end
+
+  def close_heading_gaps(fragment)
+    previous = 1
+    fragment.css("h1, h2, h3, h4, h5, h6").each do |heading|
+      previous = [heading.name.delete_prefix("h").to_i, previous + 1].min
+      heading.name = "h#{previous}"
+    end
   end
 
   def remove_kit_template_chrome(fragment, newsletter_title)
@@ -266,6 +275,7 @@ module NewsletterSync
     end
 
     image["src"] = src
+    image["alt"] ||= ""
     image["loading"] = "lazy"
   end
 

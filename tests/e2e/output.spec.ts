@@ -51,3 +51,13 @@ test("source and tooling files are not published", () => {
   }
   expect(existsSync(`${SITE}/.well-known/security.txt`)).toBe(true);
 });
+
+test("headings never skip a level and images declare their size", () => {
+  for (const { path, html } of builtPages()) {
+    const levels = [...html.matchAll(/<h([1-6])[\s>]/g)].map(([, level]) => Number(level));
+    const skipped = levels.filter((level, index) => level > (levels[index - 1] ?? 1) + 1);
+    expect.soft(skipped, path).toEqual([]);
+    const unsized = [...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag).filter((tag) => /\ssrc="?\//.test(tag) && !/\swidth=/.test(tag));
+    expect.soft(unsized, path).toEqual([]);
+  }
+});

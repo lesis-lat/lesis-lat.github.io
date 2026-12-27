@@ -27,7 +27,17 @@ class NewsletterHeadingsTest < Minitest::Test
   end
 
   def test_does_not_create_invalid_heading_levels
-    assert_equal [["h2", "Section"], ["h6", "Detail"]],
+    assert_equal [["h2", "Section"], ["h3", "Detail"]],
       headings("<h1>Section</h1><h6>Detail</h6>")
+  end
+
+  def test_never_skips_a_level_under_the_page_title
+    assert_equal [["h2", "Section"], ["h3", "Detail"], ["h4", "Deeper"], ["h2", "Next"]],
+      headings("<h3>Section</h3><h5>Detail</h5><h6>Deeper</h6><h2>Next</h2>")
+  end
+
+  def test_images_without_a_description_are_marked_as_decorative
+    html = NewsletterSync.sanitize_content('<img src="https://cdn.example/a.png"><img src="https://cdn.example/b.png" alt="B">')
+    assert_equal ["", "B"], Nokogiri::HTML5.fragment(html).css("img").map { |image| image["alt"] }
   end
 end
