@@ -55,12 +55,29 @@ jobs:
     needs: build
     runs-on: ubuntu-24.04
     permissions:
+      actions: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Wait for the branch build that GitHub Pages may still run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          COMMIT: ${{ github.sha }}
+        run: |
+          for attempt in $(seq 1 60); do
+            pending=$(gh api "repos/${REPOSITORY}/actions/runs?head_sha=${COMMIT}&event=dynamic" \
+              --jq '[.workflow_runs[] | select(.path | contains("pages-build-deployment")) | select(.status != "completed")] | length')
+            if [ "$pending" = "0" ]; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::warning::The branch build did not finish in ten minutes."
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
