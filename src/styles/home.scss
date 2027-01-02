@@ -17,3 +17,9 @@
 @use "partials/utilities";
 @use "partials/cookie-notice";
 @use "partials/feedback";
+
+main .sec.contact .wrap.grid p.lead {
+  text-align: start !important;
+  text-align-last: auto;
+  hyphens: manual;
+}
