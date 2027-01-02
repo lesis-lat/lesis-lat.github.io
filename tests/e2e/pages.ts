@@ -18,7 +18,6 @@ export const TEMPLATES = [
   "/about/",
   "/blog/",
   "/careers/",
-  "/careers/2489303/",
   "/consultancy/",
   "/daybreak/",
   "/deepseek/",
